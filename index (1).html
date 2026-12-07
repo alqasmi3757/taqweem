@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مرجع الوثيقة العامة لتقويم تعلم الطلبة</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&family=Reem+Kufi:wght@600;700&display=swap">
+<style>
+/* VOICE: رسمي واضح كدليل وزاري، لكن حيّ وممتع للمعلم
+   IDEA: الوثيقة نفسها تتحول إلى حلقة صفحات ثلاثية الأبعاد تدور وتُفتح
+   PICTURE: حلقة ثلاثية الأبعاد من بطاقات فصول الوثيقة فوق شريط البحث
+   COLOUR/TYPE: كحلي الوثيقة #22306b ومرجاني غلافها #e8875a، Reem Kufi للعناوين و Tajawal للنص
+   LAYOUT: بحث في الأعلى، حلقة الفصول، مرشحات، نتائج، أدوات حساب، تذييل الحقوق */
+:root{color-scheme:light dark;--bg:light-dark(#f7f7fb,#0c1230);--card:light-dark(#fff,#151c42);--ink:light-dark(#151a33,#eef0fa);--mut:light-dark(#5b6180,#a9afcf);--navy:light-dark(#22306b,#8fa2f0);--deep:#22306b;--coral:#e8875a;--line:light-dark(#e2e4ef,#28305e);--soft:light-dark(#fdf0e9,#2a2347)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.75 Tajawal,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Reem Kufi",Tajawal,sans-serif;line-height:1.2;text-wrap:balance;margin:0}
+button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+.wrap{max-width:1240px;margin:auto;padding-inline:max(4vw,16px)}
+.scroll{overflow-x:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{position:relative;overflow:hidden;color:#fff;background:radial-gradient(900px 520px at 22% 55%,#33449a 0,transparent 65%),radial-gradient(700px 400px at 90% 0,#3b2a6e 0,transparent 60%),linear-gradient(165deg,#0f1640,#1b2662 55%,#22306b);min-height:620px;isolation:isolate}
+.hero::after{content:"";position:absolute;inset:auto 0 0 0;height:6px;background:linear-gradient(90deg,var(--coral),#f6c3a6,var(--coral));z-index:3}
+#gl{position:absolute;inset:0;width:100%;height:100%;display:block;z-index:0;cursor:grab;touch-action:pan-y}
+#gl:active{cursor:grabbing}
+.drift{position:absolute;inset:0;z-index:1;pointer-events:none;perspective:700px;overflow:hidden}
+.drift button{position:absolute;pointer-events:auto;background:none;border:0;color:#fff;font:700 15px Tajawal;cursor:pointer;white-space:nowrap;opacity:.13;animation:flo 14s ease-in-out infinite alternate;padding:6px;transition:opacity .2s,color .2s}
+.drift button:hover{opacity:1;color:#ffc6a8}
+@keyframes flo{to{transform:translate3d(30px,-26px,120px)}}
+.hin{position:relative;z-index:2;pointer-events:none;padding-block:26px 480px;text-align:center}
+.hin a,.hin button,.hin input,.hin form{pointer-events:auto}
+.top{display:flex;justify-content:center;align-items:center;gap:10px;flex-wrap:wrap;font-size:14px}
+.badge{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);padding:5px 13px;border-radius:99px;backdrop-filter:blur(6px)}
+.copy-me{opacity:.85}
+.htxt{width:min(720px,100%);margin:clamp(26px,5vw,56px) auto 0}
+.eyebrow{display:inline-flex;gap:8px;align-items:center;font-size:14px;color:#ffc6a8;margin-bottom:10px}
+.eyebrow i{width:9px;height:9px;border-radius:50%;background:var(--coral);box-shadow:0 0 0 0 var(--coral);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 12px transparent}}
+.hero h1{font-size:clamp(32px,4.8vw,56px);line-height:1.08;margin:0 0 12px;text-shadow:0 10px 40px rgba(0,0,0,.4)}
+.hero h1 span{display:block;background:linear-gradient(90deg,#ffb48d,#ffe0cf,#ff9c6b);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.lead{margin:0 auto 22px;color:#d6dbf5;max-width:56ch}
+.sbox{position:relative;max-width:620px;margin:auto;text-align:start;border-radius:20px;padding:2px;background:linear-gradient(120deg,#ff9c6b,#fff 40%,#8fa2f0);box-shadow:0 24px 60px rgba(0,0,0,.45);transform:perspective(900px) rotateX(8deg);transition:transform .35s}
+.sbox:focus-within,.sbox:hover{transform:perspective(900px) rotateX(0) rotateY(0) translateY(-3px)}
+.sbox>div{display:flex;align-items:center;background:#fff;border-radius:18px}
+.sbox svg{flex:none;margin-inline:16px 4px;color:#22306b}
+.sbox input{flex:1;border:0;background:none;padding:18px 6px;font-size:18px;color:#151a33;outline:none}
+.sbox kbd{margin-inline-end:14px;font:12px Tajawal;color:#8a90ad;border:1px solid #dde;padding:2px 7px;border-radius:6px}
+.sugg{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px;justify-content:center}
+.sugg button{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.22);color:#fff;border-radius:99px;padding:6px 14px;cursor:pointer;font-size:14px;min-height:38px;backdrop-filter:blur(6px);transition:.2s}
+.sugg button:hover{background:var(--coral);border-color:var(--coral);transform:translateY(-2px)}
+.glhint{position:absolute;z-index:2;bottom:16px;left:0;right:0;justify-content:center;font-size:13px;color:#c5cbee;display:flex;gap:8px;align-items:center;pointer-events:none}
+.glhint b{display:inline-grid;place-items:center;width:26px;height:26px;border:1.5px solid #c5cbee;border-radius:50%;animation:spin 6s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.tip{position:absolute;z-index:4;pointer-events:none;background:#fff;color:#22306b;border-radius:12px;padding:8px 12px;font-size:14px;box-shadow:0 10px 30px rgba(0,0,0,.35);opacity:0;transition:opacity .15s;white-space:nowrap}
+/* بديل CSS عند تعذر WebGL */
+.stage{display:none;position:absolute;left:0;right:0;bottom:30px;height:400px;perspective:1100px;z-index:1}
+.stage.on{display:block}
+.ring{position:absolute;inset:0;margin:auto;width:160px;height:220px;transform-style:preserve-3d}
+.leaf{position:absolute;inset:0;border-radius:14px;padding:16px 14px;color:#22306b;background:linear-gradient(170deg,#fff,#eef0fa);box-shadow:0 20px 40px rgba(0,0,0,.35);display:flex;flex-direction:column;justify-content:space-between;backface-visibility:hidden;cursor:pointer}
+.leaf::before{content:"";position:absolute;inset:0 0 auto 0;height:44px;border-radius:14px 14px 0 0;background:var(--c)}
+.leaf b{position:relative;color:#fff}.leaf h3{font-size:18px;margin-top:20px}.leaf small{color:#5b6180;font-size:13px}.leaf .pg{align-self:flex-start;background:#22306b;color:#fff;border-radius:99px;padding:1px 10px;font-size:12px}
+.badge{max-width:100%}@media(max-width:860px){.hero{min-height:0}.hin{padding-bottom:370px}.htxt{margin-top:22px}.sbox,.sbox:hover,.sbox:focus-within{transform:none}.top{font-size:12.5px}.drift{display:none}}
+</style>
+<header class="hero" id="top">
+ <canvas id="gl" aria-label="مشهد ثلاثي الأبعاد لفصول الوثيقة: اسحب للتدوير واضغط على فصل لفتحه"></canvas>
+ <div class="stage" id="stage"><div class="ring" id="ring"></div></div>
+ <div class="drift" id="drift"></div>
+ <div class="tip" id="tip"></div>
+ <div class="wrap hin">
+  <div class="top"><span class="badge">وزارة التعليم · المديرية العامة للتقويم التربوي · إصدار 2026م</span><span class="badge copy-me">إعداد: أ. عبدالله بن محمد القاسمي</span></div>
+  <div class="htxt">
+   <div class="eyebrow"><i></i>مرجع تفاعلي ثلاثي الأبعاد · 74 صفحة في تطبيق واحد</div>
+   <h1>الوثيقة العامة لتقويم تعلم الطلبة <span>للصفوف (1–12)</span></h1>
+   <p class="lead">ابحث في كامل الوثيقة ورتّب نتائجك حسب النظام والصف، وافتح أي بند مع رقم صفحته الأصلية. ويمكنك تدوير مدار الفصول أو الضغط على أي فصل لفتحه.</p>
+   <form class="sbox" id="sform" role="search"><div>
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+    <input id="q" type="search" placeholder="ابحث: الدرجة الحرجة، المشروع، الدور الثاني…" autocomplete="off" aria-label="بحث في الوثيقة">
+    <kbd>/</kbd></div>
+   </form>
+   <div class="sugg" id="sugg"></div>
+  </div>
+ </div>
+ <div class="glhint"><b>⟲</b>اسحب لتدوير المدار · اضغط على أي فصل</div>
+</header>
+
+<style>
+.stats{background:var(--deep);color:#fff}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));text-align:center}
+.stat{padding:20px 8px;border-inline-start:1px solid rgba(255,255,255,.12)}
+.stat:first-child{border:0}
+.stat b{display:block;font:700 clamp(28px,4vw,42px)/1 "Reem Kufi";color:#ffb48d}
+.stat span{font-size:14px;color:#c9cff0}
+@media(max-width:600px){.stats .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}.stat:nth-child(3){border:0}}
+</style>
+<section class="stats" aria-label="أرقام الوثيقة"><div class="wrap">
+ <div class="stat"><b data-n="74">0</b><span>صفحة في الوثيقة</span></div>
+ <div class="stat"><b data-n="94">0</b><span>بندًا قابلًا للبحث</span></div>
+ <div class="stat"><b data-n="11">0</b><span>أداة تقويم</span></div>
+ <div class="stat"><b data-n="5">0</b><span>أنظمة تعليمية</span></div>
+</div></section>
+
+<style>
+.portal{padding-block:46px 10px}
+.portal h2{font-size:clamp(26px,3.4vw,38px);color:var(--navy)}
+.portal>.wrap>p{color:var(--mut);margin:.3em 0 22px}
+.flips{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;perspective:1300px}
+.flip{height:290px;position:relative;transform-style:preserve-3d;transition:transform .8s cubic-bezier(.2,.8,.2,1);cursor:pointer;border:0;background:none;padding:0;text-align:start}
+.flip:hover,.flip:focus-visible,.flip.on{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;border-radius:20px;backface-visibility:hidden;padding:20px;display:flex;flex-direction:column;overflow:hidden}
+.front{background:linear-gradient(160deg,var(--c),color-mix(in srgb,var(--c) 55%,#0f1640));color:#fff;justify-content:space-between;box-shadow:0 20px 40px -12px color-mix(in srgb,var(--c) 70%,transparent)}
+.front .L{font:700 96px/1 "Reem Kufi";opacity:.9;text-shadow:0 12px 30px rgba(0,0,0,.25)}
+.front::after{content:"";position:absolute;width:220px;height:220px;border-radius:50%;border:30px solid rgba(255,255,255,.08);left:-90px;top:-60px}
+.front h3{font-size:20px}
+.front small{color:rgba(255,255,255,.8);font-size:13px}
+.back{background:var(--card);border:2px solid var(--c);transform:rotateY(180deg);font-size:14.5px;line-height:1.6;gap:6px}
+.back ul{margin:0;padding-inline-start:1.1em}
+.back li{margin:.2em 0}
+.back span{margin-top:auto;align-self:flex-start;background:var(--c);color:#fff;border-radius:99px;padding:6px 14px;font-weight:700;font-size:14px}
+@media(max-width:1000px){.flips{grid-template-columns:repeat(auto-fill,minmax(210px,1fr))}}
+</style>
+<section class="portal" id="portal"><div class="wrap">
+ <h2>خمسة أنظمة تقويم</h2>
+ <p>مرّر المؤشر فوق البطاقة أو المسها لتقلبها وترى أبرز ضوابط النظام، ثم اضغط عليها لتعرض بنوده كلها.</p>
+ <div class="flips" id="flips"></div>
+</div></section>
+
+<style>
+.bar{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar .wrap{display:flex;gap:10px;align-items:center;padding-block:10px;flex-wrap:wrap}
+.chips{display:flex;gap:6px;flex-wrap:wrap}
+.chip{border:1.5px solid var(--line);background:var(--card);border-radius:99px;padding:5px 13px;cursor:pointer;font-size:14px;min-height:38px;transition:.2s}
+.chip[aria-pressed=true]{background:var(--deep);border-color:var(--deep);color:#fff}
+.steps{display:flex;align-items:flex-end;gap:3px;margin-inline-start:auto;overflow-x:auto;padding-bottom:2px}.sl{font-size:13px;color:var(--mut);margin-inline-end:6px;align-self:center}.step{position:relative;flex:none;min-width:34px;height:46px;border:0;background:none;cursor:pointer;font-size:13px;font-weight:700;color:var(--mut);padding:0 4px;display:flex;align-items:flex-end;justify-content:center}.step::before{content:"";position:absolute;inset:auto 2px 0 2px;height:var(--h);border-radius:6px 6px 2px 2px;background:var(--soft);z-index:-1;transition:.25s}.step{z-index:0}.step[aria-pressed=true]{color:#fff}.step[aria-pressed=true]::before{background:linear-gradient(180deg,var(--coral),#c9602f);height:calc(var(--h) + 6px)}.step:hover::before{filter:brightness(.95)}.gsel{display:flex;align-items:center;gap:8px;margin-inline-start:auto;font-size:14px;color:var(--mut)}
+.gsel select{border:1.5px solid var(--line);background:var(--card);border-radius:10px;padding:6px 10px;font-size:16px;min-height:40px}
+@media(max-width:900px){.bar{position:static}.steps{display:flex;align-items:flex-end;gap:3px;margin-inline-start:auto;overflow-x:auto;padding-bottom:2px}.sl{font-size:13px;color:var(--mut);margin-inline-end:6px;align-self:center}.step{position:relative;flex:none;min-width:34px;height:46px;border:0;background:none;cursor:pointer;font-size:13px;font-weight:700;color:var(--mut);padding:0 4px;display:flex;align-items:flex-end;justify-content:center}.step::before{content:"";position:absolute;inset:auto 2px 0 2px;height:var(--h);border-radius:6px 6px 2px 2px;background:var(--soft);z-index:-1;transition:.25s}.step{z-index:0}.step[aria-pressed=true]{color:#fff}.step[aria-pressed=true]::before{background:linear-gradient(180deg,var(--coral),#c9602f);height:calc(var(--h) + 6px)}.step:hover::before{filter:brightness(.95)}.gsel{margin-inline-start:0}}
+</style>
+<nav class="bar" aria-label="مرشحات">
+ <div class="wrap">
+  <div class="chips" id="sysChips"></div>
+  <div class="steps" id="steps" role="group" aria-label="اختيار الصف"></div>
+ </div>
+</nav>
+
+<style>
+.main{display:grid;grid-template-columns:250px minmax(0,1fr);gap:28px;padding-block:28px}
+.toc{position:sticky;top:76px;align-self:start;max-height:calc(100vh - 96px);overflow:auto;padding-inline-end:4px}
+.toc h2{font-size:16px;color:var(--mut);margin-bottom:8px}
+.toc button{display:flex;justify-content:space-between;width:100%;text-align:start;background:none;border:0;border-radius:10px;padding:9px 12px;cursor:pointer;font-size:15px;gap:8px;min-height:42px}
+.toc button:hover{background:var(--soft)}
+.toc button[aria-current=true]{background:var(--deep);color:#fff}
+.toc button i{font-style:normal;font-size:12px;opacity:.7;align-self:center}
+.head{display:flex;justify-content:space-between;align-items:end;gap:10px;flex-wrap:wrap;margin-bottom:16px}
+.head h2{font-size:clamp(24px,3vw,34px);color:var(--navy)}
+.head p{margin:0;color:var(--mut)}
+.res{display:grid;gap:14px;perspective:1400px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;position:relative;transform-style:preserve-3d;transition:transform .25s,box-shadow .25s;box-shadow:0 1px 0 var(--line);animation:rise .45s both}
+.card:hover{box-shadow:0 16px 40px rgba(34,48,107,.14)}
+@keyframes rise{from{opacity:0;transform:rotateX(-14deg) translateY(16px)}}
+.card .meta{display:flex;gap:8px;flex-wrap:wrap;font-size:13px;margin-bottom:6px}
+.tag{border-radius:99px;padding:1px 10px;background:var(--soft);color:var(--ink)}
+.tag.p{background:var(--deep);color:#fff}
+.card .wm{position:absolute;left:18px;top:10px;font:700 54px/1 "Reem Kufi";color:transparent;-webkit-text-stroke:1.5px color-mix(in srgb,var(--navy) 22%,transparent);pointer-events:none}.card h3{font-size:20px;margin-bottom:4px;color:var(--navy)}
+.body{color:var(--ink)}
+.body p{margin:.4em 0}
+.body ul,.body ol{margin:.4em 0;padding-inline-start:1.3em}
+.body li{margin:.25em 0}
+.clip{max-height:9.5em;overflow:hidden;-webkit-mask:linear-gradient(#000 60%,transparent)}
+.more{background:none;border:0;color:var(--coral);font-weight:700;cursor:pointer;padding:6px 0;min-height:40px}
+mark{background:#ffd9c3;color:#151a33;border-radius:4px;padding:0 2px}
+table{border-collapse:collapse;width:100%;margin:.6em 0;font-size:15px}
+th,td{border:1px solid var(--line);padding:7px 10px;text-align:start;vertical-align:top}
+th{background:var(--deep);color:#fff;font-weight:700}
+td.n{text-align:center;font-weight:700;white-space:nowrap}
+tr:nth-child(even) td{background:color-mix(in srgb,var(--soft) 55%,transparent)}
+.empty{text-align:center;padding:50px 10px;color:var(--mut)}
+@media(max-width:900px){.main{grid-template-columns:minmax(0,1fr)}.toc{position:static;max-height:none;display:flex;overflow-x:auto;gap:6px}.toc h2{display:none}.toc button{flex:none;width:auto;border:1px solid var(--line)}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;color:var(--mut);font-weight:700}.stack td:empty{display:none}}
+</style>
+<main class="wrap main" id="browse">
+ <aside class="toc" id="toc" aria-label="فهرس الوثيقة"></aside>
+ <section>
+  <div class="head"><div><h2 id="rtitle">كل محتوى الوثيقة</h2><p id="rcount"></p></div></div>
+  <div class="res" id="res"></div>
+ </section>
+</main>
+
+<style>
+.tools{background:linear-gradient(180deg,var(--bg),var(--soft));padding-block:44px;border-top:1px solid var(--line)}
+.tools h2{font-size:clamp(24px,3vw,34px);color:var(--navy)}
+.tools>.wrap>p{color:var(--mut);margin:.3em 0 22px}
+.tg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;perspective:1200px}
+.tool{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;transition:transform .2s;transform-style:preserve-3d}
+.tool h3{font-size:19px;margin-bottom:10px}
+.tool label{display:block;font-size:14px;color:var(--mut);margin:10px 0 4px}
+.tool input,.tool select{width:100%;border:1.5px solid var(--line);background:var(--bg);border-radius:10px;padding:9px 12px;font-size:16px;min-height:44px}
+.out{margin-top:14px;border-radius:14px;padding:14px;background:var(--deep);color:#fff;min-height:96px}
+.out .big{font:700 clamp(28px,4vw,40px)/1.1 "Reem Kufi"}
+.out small{display:block;color:#d6dbf5;margin-top:6px;font-size:14px;line-height:1.6}
+@media(max-width:900px){.tg{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="tools" id="tools">
+ <div class="wrap">
+  <h2>أدوات تطبيقية من الوثيقة</h2>
+  <p>تحسب لك الأدوات وفق ضوابط نظام التعليم العام. قبل اعتماد أي نتيجة ارجع إلى البند المذكور تحت كل أداة.</p>
+  <div class="tg">
+   <div class="tool tilt">
+    <h3>مستوى الأداء من الدرجة</h3>
+    <label for="lvG">الصف</label><select id="lvG"></select>
+    <label for="lvM">الدرجة (من 100)</label><input id="lvM" type="number" min="0" max="100" value="83">
+    <div class="out" id="lvO"></div>
+   </div>
+   <div class="tool tilt">
+    <h3>معالجة الدرجة الحرجة (5–11)</h3>
+    <label for="crP">الفترة</label>
+    <select id="crP"><option value="1">نهاية الفصل الدراسي الأول</option><option value="2">بعد نتيجة الدور الأول (متوسط الفصلين)</option><option value="3">بعد نتيجة الدور الثاني</option></select>
+    <label for="crM">درجة الطالب</label><input id="crM" type="number" min="0" max="100" value="48">
+    <div class="out" id="crO"></div>
+   </div>
+   <div class="tool tilt">
+    <h3>نتيجة الانتقال والإعادة</h3>
+    <label for="trG">الصف</label><select id="trG"></select>
+    <label for="trN" id="trL">عدد المواد التي حصل فيها على (هـ)</label><input id="trN" type="number" min="0" max="15" value="2">
+    <label for="trR">المرحلة</label><select id="trR"><option value="1">النتيجة النهائية (الدور الأول)</option><option value="2">بعد الدور الثاني</option></select>
+    <div class="out" id="trO"></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<style>
+.dlg{position:fixed;inset:0;z-index:50;display:none;place-items:center;background:rgba(10,14,40,.55);backdrop-filter:blur(4px);padding:16px;perspective:1400px}
+.dlg.on{display:grid}
+.sheet{background:var(--card);width:min(820px,100%);max-height:88vh;overflow:auto;border-radius:20px;padding:26px clamp(18px,3vw,34px);box-shadow:0 40px 90px rgba(0,0,0,.45);animation:flip .5s cubic-bezier(.2,.8,.2,1) both;transform-origin:right center}
+@keyframes flip{from{transform:rotateY(-70deg);opacity:0}}
+.sheet header{display:flex;justify-content:space-between;gap:10px;align-items:start;margin-bottom:8px}
+.sheet h2{font-size:clamp(22px,3vw,30px);color:var(--navy)}
+.x{border:0;background:var(--soft);border-radius:12px;width:44px;height:44px;cursor:pointer;font-size:22px;flex:none}
+.nav2{display:flex;justify-content:space-between;gap:10px;margin-top:18px;border-top:1px solid var(--line);padding-top:14px}
+.nav2 button{border:1.5px solid var(--line);background:var(--bg);border-radius:12px;padding:8px 14px;cursor:pointer;min-height:44px;max-width:48%}
+.nav2 .copy{border:0;background:var(--coral);color:#fff;border-radius:12px;padding:8px 14px;cursor:pointer;min-height:44px;font-weight:700}
+</style>
+<div class="dlg" id="dlg" role="dialog" aria-modal="true" aria-labelledby="dT">
+ <article class="sheet" id="sheet">
+  <header><div><div class="meta" id="dM" style="display:flex;gap:8px;flex-wrap:wrap;font-size:13px"></div><h2 id="dT"></h2></div><button class="x" id="dX" aria-label="إغلاق">×</button></header>
+  <div class="body" id="dB"></div>
+  <div class="nav2"><button id="dPrev"></button><button class="copy" id="dCopy">نسخ النص</button><button id="dNext"></button></div>
+ </article>
+</div>
+
+<style>
+.foot{background:#141b45;color:#d6dbf5;padding:34px 0 40px;font-size:15px}
+.foot .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px}
+.foot h3{color:#fff;font-size:19px;margin-bottom:6px}
+.foot .rights{border:1px solid rgba(232,135,90,.5);border-radius:14px;padding:14px 16px;background:rgba(232,135,90,.08)}
+.foot .rights b{color:#f6b08b}
+@media(max-width:800px){.foot .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<footer class="foot">
+ <div class="wrap">
+  <div>
+   <h3>إعداد وتصميم وبرمجة: الأستاذ عبدالله بن محمد القاسمي</h3>
+   <p style="margin:0">مدرسة عبد بن الجلندى للتعليم الأساسي (7–9) · سلطنة عُمان</p>
+   <p style="margin:.6em 0 0;color:#a9afcf">مصدر المحتوى: «الوثيقة العامة لتقويم تعلم الطلبة للصفوف (1–12)»، المديرية العامة للتقويم التربوي، وزارة التعليم، إصدار 2026م. أرقام الصفحات تشير إلى صفحات الوثيقة الأصلية. وعند أي اختلاف يُعتمد نص الوثيقة الرسمية.</p>
+  </div>
+  <div class="rights">
+   <b>حقوق العمل محفوظة ©</b> 2026 — هذا التطبيق بتصميمه وبرمجته وطريقة عرضه من عمل الأستاذ عبدالله بن محمد القاسمي. يُسمح باستخدامه للأغراض التعليمية مع ذكر المصدر، ولا يجوز نسخه أو إعادة نشره أو نسبته لغير صاحبه أو استخدامه لأغراض تجارية دون إذن خطي منه.
+  </div>
+ </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+{
+/* ===== بيانات الوثيقة ===== */
+const CH={
+ intro:{n:'المقدمة',c:'#6b7bd6',p:8},
+ terms:{n:'مصطلحات الوثيقة',c:'#3c9a8f',p:10},
+ guide:{n:'أولًا: الموجهات العامة',c:'#e8875a',p:12},
+ cont:{n:'ثانيًا: التقويم المستمر',c:'#8a5cc9',p:14},
+ tools:{n:'ثالثًا: أدوات التقويم',c:'#d4566a',p:16},
+ mod:{n:'رابعًا: الفحص والتدقيق',c:'#4a8fd1',p:20},
+ sys:{n:'خامسًا: أنظمة التقويم',c:'#22306b',p:22},
+ crit:{n:'سادسًا: الدرجة الحرجة',c:'#c9772f',p:66},
+ app:{n:'الملاحق',c:'#5c8a3a',p:70}
+};
+const SYS={a:'أ) التعليم العام',b:'ب) البرامج الدولية',c:'ج) التربية الخاصة',d:'د) المهني والتقني',e:'هـ) محو الأمية وتعليم الكبار'};
+const T=(h,rows,cls='')=>`<div class="scroll"><table class="${cls}"><thead><tr>${h.map(x=>`<th>${x}</th>`).join('')}</tr></thead><tbody>${rows.map(r=>`<tr>${r.map((x,i)=>`<td${/^[\d٪%–\-—]/.test(String(x))&&String(x).length<12?' class="n"':''}>${x}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+const L=a=>`<ul>${a.map(x=>`<li>${x}</li>`).join('')}</ul>`;
+const O=a=>`<ol>${a.map(x=>`<li>${x}</li>`).join('')}</ol>`;
+const LV_F=T(['وصف المستوى','الرمز','الدرجة','Grade'],[['ممتاز','أ','90–100','A Excellent'],['جيد جدًا','ب','80–89','B Very Good'],['جيد','ج','65–79','C Good'],['مقبول','د','50–64','D Satisfactory'],['راسب','هـ','أقل من 50','F Fail']]);
+const LV_E=T(['وصف المستوى','الرمز','الدرجة','Grade'],[['ممتاز','أ','90–100','A Excellent'],['جيد جدًا','ب','80–89','B Very Good'],['جيد','ج','65–79','C Good'],['مقبول','د','50–64','D Satisfactory'],['يحتاج إلى مساعدة','هـ','أقل من 50','E Requires Additional Support']]);
+const ABS='يُعد حضور الطالب لامتحان نهاية الفصل الدراسي الأول أو الثاني أو الدور الثاني إلزاميًا، وإذا تغيب عن امتحان نهاية الفصل فعليه الجلوس لامتحان الدور الثاني في المواد التي تغيب عنها في الفصل الذي تغيب فيه، وإذا غاب عن أي مادة من مواد الدور الثاني فيُعد راسبًا (للغياب).';
+const CORE='التربية الإسلامية، اللغة العربية، اللغة الإنجليزية، الرياضيات، مواد العلوم (فيزياء، كيمياء، أحياء)، الدراسات الاجتماعية';
+const PROM510=O(['يُنقل الطالب إلى الصف الأعلى عند حصوله على مستوى (أ–د) في المواد: '+CORE+'.','يبقى للإعادة إذا حصل على (هـ) في النتيجة النهائية (الدور الأول) في أكثر من ثلاث مواد من هذه المواد.','يؤدي امتحان الدور الثاني إذا حصل على (هـ) في ثلاث مواد منها كحد أقصى، في محتوى المادة للفصل الذي رسب فيه.','يبقى للإعادة إذا حصل على (هـ) في النتيجة النهائية في إحدى مواد الدور الثاني.'])+'<p><b>ملاحظة:</b> '+ABS+'</p>';
+const PROM11=O(['يُنقل إلى الصف الأعلى عند حصوله على مستوى (أ–د) في جميع المواد الأساسية والاختيارية.','يبقى للإعادة إذا حصل على (هـ) في النتيجة النهائية في أكثر من ثلاث مواد دراسية.','يؤدي امتحان الدور الثاني إذا حصل على (هـ) في ثلاث مواد كحد أقصى، في محتوى المادة للفصل الذي رسب فيه، ويبقى للإعادة إذا حصل على (هـ) في إحدى مواد الدور الثاني.'])+'<p><b>ملاحظة:</b> '+ABS+'</p>';
+const PROM12=O(['يُمنح مؤهل دبلوم التعليم العام عند حصوله على مستوى (أ–د) في جميع المواد الأساسية والاختيارية.','يؤدي امتحان الدور الثاني إذا حصل على (هـ) في ثلاث مواد كحد أقصى، في محتوى المادة للفصل الذي رسب فيه، ويبقى للإعادة إذا حصل على (هـ) في إحدى مواد الدور الثاني.','يبقى للإعادة إذا حصل على (هـ) في النتيجة النهائية في أكثر من ثلاث مواد، لعام دراسي واحد فقط.']);
+const REP=T(['الصف','المادة','التقرير الأول','التقرير الثاني','التقرير الثالث'],[['1–4','المواد الأساسية','منتصف الفصل الأول','نهاية الفصل الأول','منتصف الفصل الثاني'],['1–4','المواد المصاحبة','نهاية الفصل الأول','منتصف الفصل الثاني','—'],['5–12','التربية الإسلامية، اللغة العربية، اللغة الإنجليزية، مواد الرياضيات والعلوم والدراسات الاجتماعية، اللغات الألمانية والفرنسية والصينية، الاقتصاد، دراسات الأعمال','منتصف الفصل الأول','منتصف الفصل الثاني','—'],['5–12','الفنون التشكيلية، الرياضة المدرسية، المهارات الموسيقية، تقنية المعلومات، المهارات الحياتية','منتصف الفصل الأول','—','—']],'stack');
+const D14=(a='%')=>T(['الصف','المادة','أدوات تقويم خلال العام','الامتحان النهائي'],[['1–2','جميع المواد','100'+a,'—'],['3–4','المواد الأساسية','30'+a+' اختبارات قصيرة + 70'+a+' أدوات أخرى','—'],['3–4','المواد المصاحبة','100'+a,'—']],'stack');
+const D510=(lv)=>T(['الصف','المواد','أدوات خلال الفصل','الامتحان النهائي','إعداد الامتحان'],[['5–9','التربية الإسلامية، اللغة العربية، اللغة الإنجليزية، الرياضيات، العلوم، الأحياء، الكيمياء، الفيزياء، الدراسات الاجتماعية','60%','40%',lv],['5–9','المهارات الحياتية، الفنون التشكيلية، الرياضة المدرسية، المهارات الموسيقية، تقنية المعلومات','100%','—','—'],['10','التربية الإسلامية، اللغة العربية، اللغة الإنجليزية، الرياضيات، الأحياء، الكيمياء، الفيزياء، الدراسات الاجتماعية','40%','60%',lv],['10','المهارات الحياتية، الفنون التشكيلية، الرياضة المدرسية، المهارات الموسيقية، تقنية المعلومات','100%','—','—']],'stack');
+const C11='التربية الإسلامية، اللغة العربية، اللغة الإنجليزية، مهارات اللغة الإنجليزية، الرياضيات الأساسية، الرياضيات المتقدمة، العلوم البيئية، الأحياء، الكيمياء، الفيزياء، الدراسات الاجتماعية، الجغرافيا الاقتصادية، التاريخ (الحضارة الإسلامية)';
+const C12='التربية الإسلامية، اللغة العربية، اللغة الإنجليزية، الرياضيات الأساسية، الرياضيات المتقدمة، مهارات اللغة الإنجليزية، الأحياء، الكيمياء، الفيزياء، العلوم البيئية، الدراسات الاجتماعية، الجغرافيا والتقنيات الحديثة، التاريخ (العالم من حولي)';
+const H5=['الصف','المواد','أدوات خلال الفصل','امتحان نهاية الفصل','إعداد الامتحان'];
+
+const E=[
+/* المقدمة */
+['intro','',[1,12],8,'أهمية التقويم التربوي','تقويم عنصر أساسي مؤشرات رؤية عمان 2040',`<p>يُعد التقويم التربوي عنصرًا أساسيًا في العملية التعليمية التعلمية، لما يوفره من معلومات ومؤشرات لرصد فاعلية تعلم الطلبة وتقويم أداء النظام التعليمي؛ فهو:</p>${L(['يساعد المتعلم في معرفة مدى تقدمه وتمكنه من الكفايات والمهارات اللازمة لمواكبة الحياة العصرية وسوق العمل.','يعرّف أولياء الأمور بمستوى إنجاز أبنائهم.','يزوّد المعلم بمعلومات عن تقدم تعلم الطلبة وتحقيقهم المخرجات / المعايير أولًا بأول.','يفيد واضعي السياسات ومتخذي القرار في تطوير العملية التعليمية وتجويدها.'])}<p>وتسعى الوزارة، تنفيذًا للتوجيهات السامية بشأن التعليم المهني والتقني وإعادة هيكلة السلم الدراسي، إلى تطوير التقويم ليكون موثوقًا يتمتع بالصدق والثبات، تحقيقًا لرؤية عُمان 2040.</p>`],
+['intro','',[1,12],9,'نطاق الوثيقة ومحتواها','إطار مرجعي المدارس الحكومية الخاصة أحادية ثنائية اللغة',`<p>تُعد الوثيقة إطارًا مرجعيًا عامًا يحدد الأسس والمعايير لنظام تقويم تعلم الطلبة بجميع أدواته في الصفوف (1–12) في المدارس الحكومية والمدارس الخاصة أحادية وثنائية اللغة، وهي المرجع الرئيس لجميع الفئات المعنية بالتقويم.</p><p>تتناول: الموجهات العامة، ومفهوم التقويم المستمر وأدواته، ونظام التقويم وفق الأنظمة التعليمية: التعليم العام، والبرامج الدولية، والتربية الخاصة، والتعليم المهني والتقني، والدارسين بنظام التعليم المستمر؛ وفي كل منها: توزيع الدرجات، ومستويات الأداء، وضوابط الانتقال والإعادة، والمؤهلات الدراسية.</p>`],
+/* المصطلحات */
+['terms','',[1,12],10,'التقويم (Assessment)','تعريف',`<p>عملية منهجية منظمة تهدف إلى الحصول على مؤشرات أو معلومات أو بيانات أو حقائق عن المتعلم بطريقة علمية؛ لإصدار حكم عليه بغرض التوصل إلى تقديرات كمية وأدلة كيفية تساهم في اتخاذ أو اختيار القرار الأفضل.</p>`],
+['terms','',[1,12],10,'الوثيقة العامة لتقويم تعلم الطلبة','The General Document for Student Assessment',`<p>وثيقة تؤطر الموجهات والضوابط والإجراءات العامة لتقويم تعلم الطلبة، وتنبثق منها وثائق تقويم تعلم الطلبة في المواد الدراسية المختلفة.</p>`],
+['terms','',[1,12],10,'وثيقة تقويم تعلم الطلبة في المادة الدراسية','Students Assessment Document دليل مرجعي',`<p>دليل مرجعي متكامل يقدم إطارًا نظريًا وعمليًا شاملًا لتطبيق نظام التقويم المستمر في المادة، يهدف إلى ضمان جودة العملية التعليمية بتقديم أدوات تقويم متنوعة، وتحديد معايير واضحة لتقييم أداء الطلبة، موضحًا المفاهيم والمبادئ والخطوات والأدوات اللازمة لتنفيذ التقويم بفاعلية.</p>`],
+['terms','',[1,12],10,'التقويم المستمر (Continuous Assessment)','تعريف',`<p>التقويم الذي يقوم به المعلم أثناء عملية التدريس وبعدها للوقوف على نقاط القوة وأولويات التطوير، ويصنف إلى نوعين: التقويم التكويني (البنائي) والختامي.</p>`],
+['terms','',[1,12],10,'التقويم التكويني (Formative Assessment)','البنائي التقويم من أجل التعلم',`<p>التقويم الذي يلازم عملية التدريس اليومية، ويهدف إلى تزويد المعلم/ المدرب والطالب بنتائج مستوى الأداء باستمرار لتحسين العملية التعليمية، أي <b>التقويم من أجل التعلم</b>.</p>`],
+['terms','',[1,12],10,'التقويم الختامي (Summative Assessment)','تقويم التعلم الدرجة النهائية عذر مقبول',`<p>يطبق بغرض تقويم التعلم؛ يجمع فيه المعلمون المعلومات والأدلة بعد التعلم لتحديد مستوى التحصيل ورصد الدرجات في وقت معين، ويستخدم لإعطاء الدرجة النهائية، <b>ولا يُعاد تطبيقه إلا بعذر مقبول</b>.</p>`],
+['terms','',[1,12],10,'التحصيل الدراسي (Academic Achievement)','تعريف',`<p>مجموعة من الخبرات المعرفية والمهارات التي يكتسبها الطالب، ويعبر عنها بمؤشرات تدل على تحقيق الأهداف أو المخرجات التعليمية المتوقعة، ويمكن قياسها بأدوات التقويم المختلفة.</p>`],
+['terms','',[1,12],10,'ملف أعمال الطالب (Student Portfolio)','ملف توثيقي إنجازات',`<p>ملف توثيقي يحتوي على جميع إنجازات الطالب التعليمية خلال الفصل/ العام الدراسي وفقًا لنظام التقويم للصف، التي قيّمها المعلم/ المدرب لتشير إلى مستوى أدائه ومدى اكتسابه للمعارف والمهارات المحددة بمخرجات أو أهداف التعلم.</p>`],
+['terms','',[1,12],10,'الفحص والتدقيق (Moderation)','متابعة ميدانية إلكترونية',`<p>عملية المتابعة الميدانية المباشرة أو الإلكترونية؛ للتأكد من التطبيق السليم لأدوات التقويم المستمر، ومصداقية منح الدرجات للطلبة في ضوء المعايير والمواصفات الفنية الواردة في وثائق تقويم تعلم الطلبة.</p>`],
+['terms','',[5,11],10,'الدرجة الحرجة (Critical Grade)','تعريف ثلاث درجات درجتين',`<p>هي الدرجة التي تقل عن النهاية الصغرى للدرجة الكلية للفصل/ العام الدراسي للمادة <b>بثلاث درجات كحد أقصى</b>، أو التي تقل عن النهاية الصغرى للدرجة الكلية لمتوسط الفصلين للدور الأول/ الثاني <b>بدرجتين كحد أقصى</b>.</p>`],
+['terms','e',[1,12],11,'برنامج محو الأمية (Literacy System)','سن العاشرة',`<p>تعليم منتظم تقدمه الوزارة لمن ليس لديهم إلمام بالقراءة والكتابة، وتجاوزوا سن العاشرة، وهم غير مسجلين بأي من المدارس في المراحل التعليمية المختلفة.</p>`],
+['terms','e',[7,12],11,'برنامج تعليم الكبار (Adult Education System)','سن الخامسة عشرة',`<p>تعليم منتظم أو حر تقدمه الوزارة لمن تجاوزوا سن الخامسة عشرة، ولم تسمح لهم ظروفهم بالاستمرار في التعليم النظامي، أو الذين لا تنطبق عليهم قواعد الاستمرار فيه.</p>`],
+/* الموجهات العامة */
+['guide','',[1,12],13,'انبثاق وثائق تقويم المواد','تقويم تعلم الطلبة',`<p>تنبثق وثائق تقويم تعلم الطلبة في المواد الدراسية من الأسس والضوابط والمحددات الرئيسية المعتمدة في هذه الوثيقة، وبما يتناسب مع مخرجات وأهداف كل مادة دراسية.</p>`],
+['guide','',[1,12],13,'مواعيد تسليم الأعمال التقويمية','مشاريع تقارير تغذية راجعة',`<p>يحدد المعلمون موعدًا لإنجاز الطلبة أعمالهم التقويمية المكلفين بها كالمشاريع والتقارير وغيرها، وتسليمها في موعدها المحدد سلفًا لتقويمها وتقديم التغذية الراجعة وإعطاء الدرجات عليها.</p>`],
+['guide','',[1,12],13,'المنصات الإلكترونية المعتمدة','إلكتروني ورقي الاختبارات القصيرة داخل المدرسة',`<p>تُفعّل المنصات الإلكترونية المعتمدة من الوزارة لتنفيذ أدوات التقويم المستمر، وإذا تعذر على الطالب ذلك يسلمها إلى المعلم ورقيًا، <b>على أن تطبق الاختبارات القصيرة والامتحانات النهائية الإلكترونية داخل المدرسة</b>.</p>`],
+['guide','',[1,12],13,'الخطط العلاجية والإثرائية','متابعة مستويات التعلم أولياء الأمور',`<p>تتابع المدارس مستويات تعلم الطلبة وتنفذ الخطط العلاجية والإثرائية التي يعدها المعلمون لطلبتهم بجميع الصفوف، على أن تكون مرتبطة بمخرجات التعلم للمادة. وعلى المعنيين متابعتها وتقديم الدعم، مع التواصل مع أولياء الأمور وإخطارهم بمستويات أداء أبنائهم في جميع المواد.</p>`],
+['guide','',[1,12],13,'النهاية الصغرى والكبرى للمواد','50 درجة 100 درجة نتائج التحصيل',`<p>تكون <b>النهاية الصغرى (50 درجة)</b> و<b>النهاية الكبرى (100 درجة)</b> لجميع المواد الدراسية في الصفوف (1–12).</p>`],
+['guide','',[1,12],13,'إبلاغ الطالب بدرجات التقويم المستمر','قبل الامتحانات النهائية',`<p>تقوم المدرسة بإبلاغ الطالب بالدرجة الحاصل عليها في أدوات التقويم المستمر قبل بدء الامتحانات النهائية.</p>`],
+['guide','',[5,12],13,'إبلاغ طلبة الدور الثاني','رسالة رسمية أسبوع موعد الامتحان',`<p>تبلغ المدرسة الطلبة الحاصلين على دور ثانٍ وأولياء أمورهم <b>قبل موعد الامتحان بأسبوع على الأقل</b> برسالة رسمية يوضح فيها موعد الامتحان بالتاريخ واليوم والساعة، والمادة والفصل الدراسي الذي سيمتحن فيه الطالب.</p>`],
+['guide','',[1,11],13,'التظلم على النتيجة','خمسة أيام عمل',`<p>يسمح لطلبة الصفوف (1–11) التظلم على النتيجة في مدة <b>لا تزيد عن خمسة أيام عمل</b> من ظهور النتائج.</p>`],
+['guide','',[12,12],13,'إعادة الصف الثاني عشر للراسب','لعام دراسي واحد فقط الانتقال والإعادة',`<p>يسمح للطالب الراسب في الصف الثاني عشر إعادة الصف في العام التالي مباشرة، <b>ولعام دراسي واحد فقط</b>.</p>`],
+['guide','',[12,12],13,'تحسين المستوى للناجح في الدبلوم','دبلوم التعليم العام التعليم المستمر المدارس الخاصة',`<p>يسمح للطالب الناجح في دبلوم التعليم العام وما في مستواه — إذا رغب في تحسين مستواه — إعادة الدراسة في الصف الثاني عشر في نظام التعليم المستمر أو المدارس الخاصة حسب اللوائح والأنظمة.</p>`],
+['guide','',[1,12],13,'الراسبون عدة مرات','تعليم الكبار المدارس الخاصة مناسبة العمر',`<p>يسمح للطلبة الراسبين عدة مرات بالتسجيل في المدارس الخاصة أو تعليم الكبار، ويمكنهم التسجيل في التعليم النظامي بالمدارس الحكومية بعد دراسة عام كامل في تعليم الكبار أو المدارس الخاصة <b>بشرط النجاح ومناسبة العمر</b>.</p>`],
+/* التقويم المستمر */
+['cont','',[1,12],15,'التقويم التكويني (البنائي)','من أجل التعلم تشخيص تغذية راجعة لا يرصد درجات',`<p>يطبق أثناء العملية التعليمية التعلمية لتشخيص احتياجات الطلبة، والتخطيط للخطوات التالية للتدريس، وتزويد الطلبة بالتغذية الراجعة الفعالة. <b>ولا يهدف إلى رصد الدرجات</b>، وإنما يطبق بغرض التقويم من أجل التعلم.</p>`],
+['cont','',[1,12],15,'التقويم الختامي','تقويم التعلم رصد الدرجات',`<p>يطبق بغرض تقويم التعلم؛ يجمع فيه المعلمون المعلومات والأدلة بعد التعلم لتحديد مستوى التحصيل ورصد الدرجات في وقت معين، ويستخدم لإعطاء الدرجة النهائية ولتوفير مؤشرات عن مدى استيفاء معايير التقويم، ولا يعاد تطبيقه إلا بعذر مقبول.</p>`],
+/* الأدوات */
+['tools','',[1,12],17,'الحوار الشفوي (Oral Dialogue)','أداة شفوية',`<p>تطبق باستخدام مواقف تعليمية تعلمية مختلفة للحصول على استجابات شفوية من الطلبة حول قضية أو موضوع متعلق بأهداف المنهج ومخرجاته، ويتم الحوار بين طرفين أو أكثر (المعلم/ المدرب والطالب، أو مجموعة طلبة، أو الطالب وزميله).</p>`],
+['tools','',[1,12],17,'العرض الشفوي (Oral Presentation)','أداة',`<p>يقدم فيها الطالب عرضًا شفويًا أمام زملائه في موضوع متعلق بأهداف المنهج ومخرجاته، ويمكنه استخدام الأدوات المعينة في عرضه.</p>`],
+['tools','',[1,12],17,'الملاحظة (Observation)','أداة التعلم التعاوني',`<p>تتزامن مع التدريس اليومي لجمع البراهين والأدلة عن إنجازات الطالب فرديًا أو ضمن مجموعة، وتتم وفق الآتي:</p>${L(['متابعة المعلم/ المدرب لتقدم تعلم الطالب بصورة منتظمة وتسجيلها لاتخاذ قرار تعليمي.','يقدم فيها المتعلم وصفًا لتعلمه من خلال تحليل أدائه ونقده وربطه بتجارب التعلم المستقبلية، مما يعمّق التعلم ومهارات التفكير.'])}`],
+['tools','',[1,12],17,'الواجب المنزلي (Homework)','أداة ليس يوميًا الفروق الفردية',`<p>أداة ممنهجة ومخطط لها لتحقيق أهداف ومخرجات معينة، <b>ولا تكون بشكل يومي</b>. يحددها المعلم ويكلف الطالب بأدائها في المنزل، مع مراعاة الفروق الفردية، وأن تُصحح بدقة مع تقديم التغذية الراجعة.</p>`],
+['tools','',[1,12],17,'الأسئلة القصيرة (Quizzes)','10 دقائق سؤال أو سؤالين مخرج واحد',`<p>تستخدم أثناء الحصة للتأكد من اكتساب المعارف والمهارات، وتكون في حدود <b>سؤال أو سؤالين</b> تقيس <b>مخرجًا تعليميًا واحدًا</b>، يجيب عنها الطالب كتابيًا، <b>ولا يزيد زمنها عن 10 دقائق</b>، مع تغذية راجعة فورية.</p>`],
+['tools','',[1,12],17,'الاختبارات القصيرة (Short Test)','حصة دراسية واحدة نهاية درس وحدة',`<p>يعدها المعلم/ المدرب لقياس مستوى الطلبة في نهاية درس أو مجموعة دروس أو وحدة، وفق المواصفات المحددة. <b>مدتها حصة دراسية واحدة فقط</b>، مع تغذية راجعة فورية، <b>ولا تطبق وفق جداول محددة</b>.</p>`],
+['tools','',[1,12],17,'المشروع (Project)','استقصاء تفكير ناقد خامات البيئة غير مكلف',`<p>أداة تعتمد على العمل الإجرائي المهاري والاستقصاء لتنمية التفكير الناقد وإنتاج الأفكار؛ يدرس فيها الطالب أو مجموعة ظاهرة أو مشكلة ويجمعون المعلومات من مصادر مختلفة وصولًا إلى نتائج أو حل مقترح أو خطة أو توصيات.</p>${L(['يطرح المعلم أسئلة على الطالب حول مشروعه للتأكد من درايته بمحتواه وأنه من عمله وإنتاجه.','يكون من خامات بيئة الطالب قدر الإمكان.','لا يُكلف الطالب أي موارد خارجية مكلفة ماليًا.'])}`],
+['tools','',[1,12],17,'الأنشطة العملية / الأداء العملي (Practical Activities)','مهارات عملية أدائية',`<p>أداة لقياس تعلم الطالب وتطوير أدائه المهاري بشكل شامل، تتيح له تطبيق معرفته في سياقات واقعية. يقوم بها عمليًا وحده أو بالتعاون مع معلمه وزملائه داخل الحصة أو خارجها لتنمية المهارات العملية والأدائية المضمنة في المخرجات.</p>`],
+['tools','',[1,12],18,'التقرير (Report)','صفحة أو صفحتين مصادر',`<p>نص مكتوب في موضوع معين بحيادية، في حدود <b>صفحة أو صفحتين</b>، يصف فيه الطالب شيئًا شاهده أو مكانًا زاره أو تجربة قام بها أو يلخص موضوعًا قرأه، وقد يتضمن جداول ورسومًا بيانية وتوصيات ويشير إلى مصادره. ويطرح المعلم أسئلة للتأكد من درايته بمحتوى التقرير وأنه من عمله.</p>`],
+['tools','',[1,12],18,'الاختبار العملي (Practical Test)','تطبيق المعرفة النظرية',`<p>أداة تهدف إلى تقويم مهارات الطالب في تطبيق المعرفة النظرية في السياقات العملية المرتبطة بالمخرجات/ المهارات العملية للمادة.</p>`],
+['tools','',[5,12],18,'الامتحان النهائي (Final Exam)','مواصفات تفصيلية أوزان نسبية نهاية الفصل',`<p>أداة تقويم ختامية تطبق <b>نهاية الفصل الدراسي</b>، وتتطلب مواصفات تفصيلية استنادًا إلى مخرجات أو أهداف المنهج ومستويات التعلم مقرونة بالأوزان النسبية لكل مستوى، ونوع/ أنماط الأسئلة وعددها، وعدد الجزئيات أو المفردات.</p>`],
+['tools','',[1,12],19,'ما ينبغي على المعنيين عند تطبيق أدوات التقويم','تقويم ذاتي فروق فردية مجيدين تغذية راجعة الأسرة',O(['توظيف أدوات التقويم المحددة في وثيقة تقويم المادة حضوريًا أو عن بعد.','ربط عمليات التقويم بمخرجات أو أهداف التعلم لكل مادة.','توظيف الأدوات لتطوير أداء الطلبة بناءً على نقاط القوة وأولويات التطوير.','مراعاة جوانب التعلم المختلفة وتنمية الفكر الناقد والقدرات الابتكارية والإبداعية.','تعزيز التقويم الذاتي بإتاحة الفرصة للطالب لتقويم بعض أعماله.','مراعاة الفروق الفردية مع الاهتمام بالمجيدين دراسيًا.','تقديم المساعدة للطلبة متوسطي التحصيل ومن لم يحققوا المستوى المطلوب وطلبة التربية الخاصة.','تقديم التغذية الراجعة الفورية والمستمرة.','تعزيز دور الأسرة في التوجيه والمتابعة وتزويدها بمعلومات دقيقة.'])],
+['tools','',[1,12],19,'حفظ ملف أعمال الطالب','ملف توثيقي مرجع لجان الفحص والتدقيق',`<p>على المعنيين متابعة حفظ نماذج من أعمال الطلبة في ملف توثيقي خلال الفصل/ العام الدراسي وفق نظام التقويم في المادة. ويعد الملف مرجعًا للمعلم ومدير المدرسة وولي الأمر، ومصدرًا مهمًا للجان الفحص والتدقيق (المستمر والختامي) في توفير الأدلة المطلوبة.</p>`],
+/* الفحص والتدقيق */
+['mod','',[1,12],20,'الفحص والتدقيق','دليل الفحص والتدقيق ما عدا الامتحان النهائي',`<p>تنفذ عملية الفحص والتدقيق بالمتابعة الميدانية المباشرة أو الإلكترونية للتأكد من التطبيق السليم لأدوات التقويم المطبقة خلال الفصل الدراسي <b>فيما عدا الامتحان النهائي</b>، ومصداقية الدرجات المعطاة في ضوء المعايير والمواصفات الفنية.</p><p>وللتفصيل يُرجع إلى <b>دليل الفحص والتدقيق</b> المعد من المديرية العامة للتقويم التربوي.</p>`],
+/* أ التعليم العام */
+['sys','a',[1,12],23,'نظام العام الدراسي ونظام الفصلين','الصفوف 1-4 عام دراسي 5-12 فصلين متوسط',`<p>يطبق في الصفوف (1–4) <b>نظام العام الدراسي</b>؛ تطبق فيه جميع أدوات التقويم المستمر <b>باستثناء الامتحان النهائي</b>، ويحتسب أداء التلميذ خلال العام كنتيجة نهائية.</p><p>ويطبق في الصفوف (5–12) <b>نظام الفصلين الدراسيين</b>؛ يتضمن كل فصل امتحان نهاية الفصل وأدوات تقويم أخرى، ويحتسب <b>متوسط الفصلين</b> نتيجة نهائية للعام.</p>`],
+['sys','a',[1,4],23,'توزيع الدرجات للصفوف (1–4)','اختبارات قصيرة 30% أدوات أخرى 70%',D14()],
+['sys','a',[5,10],24,'توزيع الدرجات للصفوف (5–10)','60% 40% المديريات التعليمية',D510('على مستوى المديريات التعليمية')],
+['sys','a',[11,11],25,'توزيع الدرجات للصف الحادي عشر','40% 60% المديريات 70% 30% المدرسة',T(H5,[['11',C11,'40%','60%','على مستوى المديريات التعليمية'],['11','الفنون التشكيلية، الرياضة المدرسية، المهارات الموسيقية','70%','30%','على مستوى المدرسة'],['11','تقنية المعلومات/ والاتصالات، اللغة الألمانية، اللغة الفرنسية، اللغة الصينية، دراسات الأعمال، الاقتصاد','60%','40%','على مستوى المدرسة']],'stack')],
+['sys','a',[12,12],26,'توزيع الدرجات للصف الثاني عشر','30% 70% المديرية العامة للتقويم التربوي دبلوم',T(H5,[['12',C12,'30%','70%','المديرية العامة للتقويم التربوي'],['12','الفنون التشكيلية، الرياضة المدرسية، المهارات الموسيقية','70%','30%','المديرية العامة للتقويم التربوي'],['12','تقنية المعلومات/ والاتصالات، اللغة الألمانية، اللغة الفرنسية، اللغة الصينية، دراسات الأعمال، الاقتصاد','60%','40%','المديرية العامة للتقويم التربوي']],'stack')],
+['sys','a',[1,4],28,'مستويات الأداء للصفوف (1–4)','ممتاز جيد جدا مقبول يحتاج إلى مساعدة E',`<p>يحدد مستوى الأداء في كشف الدرجات لكل مادة دون الإشارة إلى المجموع الكلي والنسبة العامة:</p>${LV_E}`],
+['sys','a',[5,12],28,'مستويات الأداء للصفوف (5–12)','ممتاز جيد جدا مقبول راسب F',`<p>يحدد مستوى الأداء في كشف الدرجات لكل مادة دون الإشارة إلى المجموع الكلي والنسبة العامة:</p>${LV_F}`],
+['sys','a',[1,4],29,'الانتقال للصفوف (1–4)','ينقل خطط علاجية',`<p>يُنقل الطالب إلى الصف الأعلى مع وضع الخطط العلاجية المناسبة للمواد التي لم يحقق فيها مستوى الأداء المطلوب.</p>`],
+['sys','a',[5,10],29,'الانتقال والإعادة للصفوف (5–10)','دور ثان أكثر من ثلاث مواد إعادة غياب',PROM510],
+['sys','a',[11,11],30,'الانتقال والإعادة للصف الحادي عشر','جميع المواد الأساسية والاختيارية دور ثان',PROM11],
+['sys','a',[12,12],30,'منح الدبلوم والإعادة للصف الثاني عشر','دبلوم التعليم العام دور ثان إعادة',PROM12],
+['sys','a',[5,12],31,'الانتقال بعد الرسوب المتكرر لعامين متتاليين','رسوب متكرر عامين تعليم الكبار المدارس الخاصة شرط السن انضباط',`<p><b>الصفوف (5–11):</b> يُنقل الطالب إلى الصف الأعلى مع خطة علاجية بشرط:</p>${L(['أن يكون منضبطًا وفق لائحة شؤون الطلبة (لم يصدر بحقه قرار من لجنة شؤون الطلبة بالمديرية بسبب مخالفة الانتظام).','ألا يكون قد تغيب عن امتحانات الدور الأول أو الثاني في مادة أو أكثر.','أن يكون عمره مناسبًا للصف المنتقل إليه.'])}<p>فإذا لم يحقق أحد الشروط:</p>${L(['الصفان (5–6): يُرفع إلى الصف الأعلى مع خطة علاجية.','الصفوف (7–11): يُرفع على أن يُسجل بنظام تعليم الكبار، أو يسمح له بالنقل إلى المدارس الخاصة، وإذا نجح يحق له إعادة قيده نظاميًا بالمدارس الحكومية بشرط السن.'])}<p><b>الصف 12:</b> يسمح له بالتسجيل بنظام تعليم الكبار، أو إعادة قيده في المدارس الخاصة وفق اللوائح.</p>`],
+['sys','a',[1,12],33,'مواعيد التقارير الوصفية','تقرير وصفي منتصف الفصل',`<p>يُرصد مستوى الطالب بصفة مستمرة، ويُمنح تقارير وصفية وتقارير أداء:</p>${REP}`],
+['sys','a',[1,12],34,'كشف الدرجات ودبلوم التعليم العام','كشف درجات بيان بمستواه',T(['الصف','الضوابط'],[['1–4','يُمنح كشفًا بدرجاته مع تحديد المستوى بالرمز نهاية العام الدراسي.'],['5–11','يُمنح كشفًا بدرجاته مع تحديد المستوى بالرمز نهاية كل فصل دراسي.'],['12','كشف بالدرجات والرمز نهاية كل فصل؛ ويمنح مؤهل «دبلوم التعليم العام» وما في مستواه بشرط تحقيق المستوى الأدنى من النجاح، ويُعطى الراسب بيانًا بمستواه.']],'stack')],
+/* ب البرامج الدولية */
+['sys','b',[1,12],35,'تقويم طلبة البرامج الدولية وتوزيع الدرجات','المؤسسات المانحة للمؤهل',`<p>يتم التقويم وفق نظام التقويم المستمر (تقويم المعلم والامتحانات النهائية) أو الامتحانات النهائية فقط، وفق ضوابط المؤسسات المانحة للمؤهل. ويقاس الأداء في الصفوف (1–12) بأدوات متنوعة وفق أنظمة الوزارة والمؤسسات المانحة.</p>`],
+['sys','b',[1,12],35,'مستويات أداء طلبة البرامج الدولية','الصفوف 1-8 التربية الإسلامية الدراسات الاجتماعية',`<p>يحدد المستوى في مرحلة المؤهلات الدولية (10–12) وفق ضوابط المؤسسات المانحة. أما الصفوف (1–8)، ومادتا التربية الإسلامية والدراسات الاجتماعية، والمواد التي تُمتحن داخليًا في الصفوف (10–12)، فوفق الآتي:</p>${LV_F}`],
+['sys','b',[1,8],36,'الانتقال والإعادة للبرامج الدولية (1–8)','دور ثان أكثر من ثلاث مواد',`<p><b>الصفوف (1–4):</b> يُنقل الطالب مع خطط علاجية للمواد التي لم يحقق فيها المستوى.</p><p><b>الصفوف (5–8):</b></p>${O(['يُنقل عند حصوله على (أ–د) في: التربية الإسلامية، اللغة العربية، اللغة الإنجليزية، الرياضيات، مواد العلوم، الدراسات الاجتماعية.','يبقى للإعادة إذا حصل على (هـ) في أكثر من ثلاث مواد منها.','يؤدي الدور الثاني إذا حصل على (هـ) في ثلاث مواد منها كحد أقصى.','يبقى للإعادة إذا حصل على (هـ) في إحدى مواد الدور الثاني.'])}<p>حضور الامتحانات النهائية إلزامي، ومن غاب عن مادة في الدور الثاني يُعد راسبًا (للغياب).</p>`],
+['sys','b',[9,9],37,'الصف التاسع في البرامج الدولية','تحويل برنامج آخر',O(['يؤدي امتحان نهاية الفصل (الأول والثاني) لمادتي التربية الإسلامية والدراسات الاجتماعية، وترصد النتيجة في النظام الإلكتروني المعتمد.','يمكنه الجلوس لامتحانات مدرسية في مواد البرنامج الدولي ويمنح تقرير أداء من المدرسة، ولا تؤثر على انتقاله إلا إذا رغب في التحويل لبرنامج آخر (دولي أو حكومي)، فيتم وفق: (أ) ينقل عند نجاحه في مواد البرنامج الدولي وحصوله على (أ–د) في التربية الإسلامية والدراسات الاجتماعية. (ب) يعيد إذا حصل على (هـ) في أكثر من ثلاث مواد. (ج) يؤدي الدور الثاني في ثلاث مواد. (د) يعيد إذا رسب في إحدى مواد الدور الثاني.'])],
+['sys','b',[10,10],37,'الصف العاشر في البرامج الدولية','معادلة شهادة الصف العاشر Mock Exams',O(['يُعادل المؤهل بشهادة الصف العاشر عند إثبات نجاحه في مواد البرنامج الدولي ومادتي التربية الإسلامية والدراسات الاجتماعية.','يؤدي امتحان نهاية الفصلين لمادتي التربية الإسلامية والدراسات الاجتماعية ويرصد إلكترونيًا.','يُنقل عند نجاحه في مواد البرنامج والمادتين وفق ضوابط المؤسسة المانحة.','يؤدي الدور الثاني إذا حصل على (هـ) في إحدى المادتين أو كلتيهما، ويعيد إذا رسب فيه.','يؤدي الدور الثاني في مواد البرنامج الدولي وفق ضوابط المؤسسة، ويعيد إذا لم يحصل على المؤهل بعده.','إذا رسب في جميع مواد البرنامج يبقى للإعادة حتى يثبت نجاحه مع بداية الفصل الثاني، فينقل للصف 11 مع بداية الفصل الثاني وتعالج نتيجة الفصل الأول وفق ضوابط الوزارة.','لا يُعتد بنتيجة الاختبارات التجريبية (Mock Exams) في الانتقال.'])],
+['sys','b',[11,11],38,'الصف الحادي عشر في البرامج الدولية','معادلة الحادي عشر Mock Exams',O(['يُعادل المؤهل بشهادة الصف الحادي عشر عند تحقيق متطلبات النجاح في البرنامج والنجاح في التربية الإسلامية والدراسات الاجتماعية.','يؤدي امتحان نهاية الفصلين للمادتين ويرصد إلكترونيًا.','يُنقل عند نجاحه في مواد البرنامج والمادتين.','يؤدي الدور الثاني في إحدى المادتين أو كلتيهما، ويعيد إذا رسب فيه.','لا يُنقل إلى الثاني عشر حتى يثبت نجاحه في مواد البرنامج التي رسب فيها مع بداية الفصل الثاني.','لا يُعتد بنتيجة الاختبارات التجريبية (Mock Exams).'])],
+['sys','b',[10,11],38,'عند عدم تطبيق اختبارات دولية للصفين 10 و11','امتحانات مدرسية تحويل',O(['يؤدي امتحان نهاية الفصل لمادتي التربية الإسلامية والدراسات الاجتماعية وترصد إلكترونيًا.','يمكنه الجلوس لامتحانات مدرسية في مواد البرنامج الدولي، ولا تؤثر على انتقاله إلا عند التحويل لبرنامج آخر.','عند التحويل: ينقل إذا نجح في جميع مواد البرنامج والمادتين؛ ويعيد إذا حصل على (هـ) في أكثر من ثلاث مواد؛ ويؤدي الدور الثاني في ثلاث مواد كحد أقصى؛ ويعيد إذا رسب في إحدى مواد الدور الثاني.'])],
+['sys','b',[12,12],39,'الصف الثاني عشر في البرامج الدولية','معادلة دبلوم التعليم العام',O(['يُعادل المؤهل بدبلوم التعليم العام عند إثبات نجاحه في مواد البرنامج الدولي ومادتي التربية الإسلامية والدراسات الاجتماعية.','يؤدي الدور الثاني في إحدى المادتين أو كلتيهما، ويعيد إذا رسب فيه.','يؤدي الدور الثاني في مواد البرنامج الدولي، ويعيد إذا لم يحصل على المؤهل بعده، ويمكنه الإعادة في البرنامج الحكومي أو أحادي/ ثنائي اللغة.','يمكنه الإعادة إذا لم يحصل على المؤهل الدولي.','يسمح للناجح إعادة الدراسة في الصف 12 في البرنامج الدولي أو غيره وفق الضوابط.','لا يُعتد بنتيجة الاختبارات التجريبية (Mock Exams).'])],
+['sys','b',[5,12],40,'الإعادة بعد الرسوب المتكرر (البرامج الدولية)','شرط العمر',T(['الصف','ضوابط الإعادة'],[['5–6','إذا استوفى شرط العمر يعاد قيده في الصف نفسه، وإلا يُرفع إلى الصف الأعلى.'],['7–8','إذا تجاوز العمر المحدد بسنة واحدة فقط يعاد قيده في الصف نفسه، وإذا تجاوزه بأكثر من سنة يُرفع إلى الصف الأعلى.'],['9–11','إذا استوفى شرط العمر يعاد قيده في الصف نفسه، وإلا يُرفع إلى الصف الأعلى.'],['12','يسمح له بالإعادة وفق شرط العمر.']],'stack')+'<p>ويُمنح طلبة البرامج الدولية تقارير بمستوياتهم ومؤهلًا دوليًا وفق ضوابط المؤسسة المانحة وضوابط معادلة المؤهلات بالوزارة.</p>'],
+/* ج التربية الخاصة */
+['sys','c',[1,4],41,'توزيع الدرجات – التربية الخاصة (1–4)','اختبارات قصيرة 30%',`<p>نظام العام الدراسي في (1–4) ونظام الفصلين في (5–12) كما في التعليم العام.</p>${D14()}`],
+['sys','c',[5,10],42,'توزيع الدرجات – التربية الخاصة (5–10)','على مستوى المدرسة 60% 40%',D510('على مستوى المدرسة')],
+['sys','c',[11,12],43,'توزيع الدرجات – التربية الخاصة (11–12)','على مستوى المدرسة المديرية العامة',T(H5,[['11',C11,'40%','60%','على مستوى المدرسة'],['11','الفنون التشكيلية، الرياضة المدرسية، المهارات الموسيقية','70%','30%','على مستوى المدرسة'],['11','تقنية المعلومات','60%','40%','على مستوى المدرسة'],['12','التربية الإسلامية، اللغة العربية، اللغة الإنجليزية، مهارات اللغة الإنجليزية، الرياضيات الأساسية والمتقدمة، الأحياء، الكيمياء، الفيزياء، العلوم البيئية، الدراسات الاجتماعية، الجغرافيا والتقنيات الحديثة، التاريخ (العالم من حولي)','30%','70%','المديرية العامة للتقويم التربوي'],['12','الفنون التشكيلية، الرياضة المدرسية','70%','30%','المديرية العامة للتقويم التربوي'],['12','تقنية المعلومات','60%','40%','المديرية العامة للتقويم التربوي']],'stack')],
+['sys','c',[1,12],44,'ضوابط تقويم فئات التربية الخاصة','صعوبات التعلم التوحد الصم الإعاقة الذهنية مزدوجو المواءمات الدمج',T(['الفئة','ضوابط التقويم'],[['صعوبات التعلم، اضطراب طيف التوحد، اضطراب نقص الانتباه وفرط الحركة، الاضطرابات السلوكية والانفعالية، ضعاف البصر، المكفوفون، ضعاف السمع وزارعو القوقعة (الدمج الكلي)','تطبق وثائق تقويم المواد في التعليم العام، مع المواءمات المتضمنة في النشرة التوجيهية لمواءمة أدوات تقويم طلبة التربية الخاصة.'],['الصم، ضعاف السمع وزارعو القوقعة (برامج الدمج السمعي ومدارس التربية الخاصة)','تطبق وثائق تقويم طلبة ذوي الإعاقة السمعية مع المواءمات.'],['ذوو الإعاقة الذهنية (الدمج العقلي ومدارس التربية الخاصة)','يُمنح تقرير وصفي عن جميع الأهداف المحددة في الخطة التربوية الفردية وجميع المهارات المقررة.'],['مزدوجو الإعاقة (المصاحبة ليست ذهنية)','تطبق وثائق البرنامج وفق الإعاقة الأكثر تأثيرًا بعد تقييم فريق التشخيص، مع المواءمات المناسبة.']],'stack')],
+['sys','c',[1,12],45,'مستويات أداء طلبة التربية الخاصة','يحتاج إلى مساعدة راسب',`<p><b>الصفوف (1–4):</b></p>${LV_E}<p><b>الصفوف (5–12):</b></p>${LV_F}`],
+['sys','c',[1,12],46,'الانتقال والإعادة – التربية الخاصة','دور ثان إعادة',`<p><b>(1–4):</b> ينقل مع خطط علاجية.</p><p><b>(5–10):</b></p>${PROM510}<p><b>(11):</b></p>${PROM11}<p><b>(12):</b></p>${PROM12}`],
+['sys','c',[5,12],47,'الرسوب المتكرر لعامين – التربية الخاصة','التعليم المستمر',T(['الصفوف','ضوابط الإعادة'],[['5–11','يُنقل الطالب إلى الصف الأعلى مع خطة علاجية.'],['12','يحول إلى نظام التعليم المستمر أو يسمح له بإعادة قيده في المدارس الخاصة وفق اللوائح.']],'stack')],
+['sys','c',[1,12],48,'التقارير الوصفية – التربية الخاصة','مواعيد',REP],
+['sys','c',[9,12],49,'مؤهلات طلبة التربية الخاصة','دبلوم التعليم العام التربية الخاصة شهادة الصف التاسع الإعاقة الذهنية',T(['الفئة','المؤهل'],[['المجموعة الأولى: صعوبات التعلم، ضعاف البصر، المكفوفون، ضعاف السمع وزارعو القوقعة (دمج كلي)، نقص الانتباه وفرط الحركة، الاضطرابات السلوكية والانفعالية، اضطرابات اللغة والكلام، الإعاقة الجسمية والصحية، طيف التوحد','دبلوم التعليم العام بعد اجتياز الصف 12 بنجاح.'],['الصم، وضعاف السمع وزارعو القوقعة (الدمج السمعي ومدارس التربية الخاصة)','دبلوم التعليم العام (التربية الخاصة) بعد اجتياز الصف 12.'],['ذوو الإعاقة الذهنية','شهادة الصف التاسع لذوي الإعاقة الذهنية.'],['مزدوجو الإعاقة (المصاحبة ليست ذهنية)','مسمى الشهادة وفق الإعاقة الأكثر تأثيرًا بعد تقييم فريق التشخيص.']],'stack')],
+/* د المهني والتقني */
+['sys','d',[11,12],50,'نظام التعليم المهني والتقني وموجهاته','نظام الفصلين مادة تخصصية كمادة واحدة',`<p>يطبق نظام الفصلين؛ وتحتسب نتيجة المواد الأساسية والاختيارية بمتوسط الفصلين، أما مواد التخصص فوفق النظام المتبع لكل تخصص.</p>${O(['النهاية الصغرى (50) والكبرى (100) لجميع المواد الأساسية والاختيارية، عدا المواد التخصصية التي تقيم وفق نظام المؤسسة المانحة للمؤهل.','تُدرج المادة التخصصية في الكشف النهائي كمادة دراسية واحدة بمسمى التخصص.'])}`],
+['sys','d',[11,12],50,'توزيع الدرجات – المواد الأساسية (المهني)','هذا وطني 40% 60% 30% 70%',T(H5,[['11','التربية الإسلامية، اللغة العربية، اللغة الإنجليزية*، الرياضيات (الأساسية/ المتقدمة)، الدراسات الاجتماعية* (هذا وطني)','40%','60%','المديريات التعليمية بالمحافظات'],['12','المواد نفسها','30%','70%','المديرية العامة للتقويم التربوي']],'stack')+'<p>* تُدرس في بعض التخصصات وفق الخطة الدراسية للتخصص.</p>'],
+['sys','d',[11,12],51,'توزيع الدرجات – المواد الاختيارية (المهني)','يختار مادة واحدة فقط',T(H5,[['11','الفيزياء، الكيمياء، الأحياء، العلوم البيئية، الجغرافيا، التاريخ، مهارات اللغة الإنجليزية','40%','60%','المديريات التعليمية بالمحافظات'],['11','تقنية المعلومات، اللغة الفرنسية، اللغة الألمانية، اللغة الصينية','60%','40%','على مستوى المدرسة'],['11','الفنون التشكيلية، الرياضة المدرسية، المهارات الموسيقية','70%','30%','على مستوى المدرسة'],['12','الفيزياء، الكيمياء، الأحياء، العلوم البيئية، الجغرافيا، التاريخ، مهارات اللغة الإنجليزية','30%','70%','المديرية العامة للتقويم التربوي'],['12','تقنية المعلومات، اللغة الفرنسية، اللغة الألمانية، اللغة الصينية','60%','40%','المديرية العامة للتقويم التربوي'],['12','الفنون التشكيلية، الرياضة المدرسية، المهارات الموسيقية','70%','30%','المديرية العامة للتقويم التربوي']],'stack')+'<p>يختار الطالب مادة اختيارية واحدة فقط.</p>'],
+['sys','d',[11,12],53,'توزيع الدرجات – المواد التخصصية (المهني)','هندسة التصنيع اللحام السفر والسياحة إدارة الأعمال',T(H5,[['11–12','اللغة الإنجليزية التخصصية، هندسة التصنيع الميكانيكية، الصحة والسلامة المهنية، صيانة المنشآت الصلبة، الصيانة الهندسية، اللحام وتشكيل المعادن، عمليات الرفع والتنزيل','70%','30%','المديرية العامة للتقويم التربوي'],['11–12','إدارة الأعمال، تقنية المعلومات، السفر والسياحة','100%','—','—']],'stack')+'<p>يختار الطالب تخصصًا واحدًا فقط.</p>'],
+['sys','d',[11,12],54,'مستويات أداء طلبة المهني والتقني','المواد التخصصية برامج دولية',`<p><b>المواد الأساسية والاختيارية:</b></p>${LV_F}<p><b>المواد التخصصية:</b> يقيم الطلبة وفق ضوابط الوزارة لكل تخصص، ويمكن تطبيق وثائق تقويم المؤسسات المشرفة للتخصصات التي تنتمي إلى برامج دولية.</p>`],
+['sys','d',[11,11],56,'الانتقال والإعادة – الحادي عشر (المهني)','اللغة الإنجليزية التخصصية التعليم العام غائب غ',O(['يشترط للانتقال إلى الثاني عشر الحصول على (د) كحد أدنى في جميع المواد المدرجة في الخطة.','إذا لم يحقق متطلبات النجاح في الفصل الأول في اللغة الإنجليزية التخصصية (للتخصصات المدرّسة بالإنجليزية) يكمل الفصل الثاني في مسار التعليم العام ويختار ثلاث مواد جديدة، وتحتسب نتيجة الفصل الثاني نتيجة كلية للعام.','إذا لم يحقق متطلبات النجاح في المادة التخصصية في الدور الثاني يعد راسبًا ويعيد في نظام التعليم العام.','إذا حصل على (هـ) في ثلاث مواد أساسية/ اختيارية أو أقل يؤدي الدور الثاني، وإذا حصل على (هـ) في مادة أو أكثر بعده يعد راسبًا ويعيد في التعليم العام.','إذا حصل على (هـ) في أكثر من ثلاث مواد يعد راسبًا ويعيد في التعليم العام.','الحضور إلزامي؛ ومن غاب عن امتحان نهاية الفصل تكون نتيجته غائبًا (غ) ويحق له الدور الثاني، ومن غاب في الدور الثاني يعد راسبًا (للغياب) ويعيد في التعليم العام.'])],
+['sys','d',[12,12],57,'الانتقال والإعادة – الثاني عشر (المهني)','BTEC التخصصات الهندسية والصناعية ثلاثة أيام',O(['إذا اجتاز المادة التخصصية وحصل على (هـ) في أكثر من ثلاث مواد أساسية/ اختيارية يعد راسبًا ويعيد في العام التالي؛ وإذا كانت ثلاثًا أو أقل يؤدي الدور الثاني، ويعيد إذا رسب فيه. وعند الإعادة: <b>تخصصات BTEC</b>: فرصة واحدة لإعادة التقدم لامتحانات المواد الأساسية التي رسب فيها خلال مواعيد امتحانات الدبلوم في العام التالي. <b>التخصصات الهندسية والصناعية</b>: يقتصر انتظامه على دراسة المواد الأساسية والاختيارية ثلاثة أيام أسبوعيًا في المدرسة ذاتها.','إذا اجتاز الأساسية والاختيارية وحصل على (هـ) في المادة التخصصية يؤدي الدور الثاني، ويعيد في التعليم العام إذا رسب فيه.','الحضور إلزامي؛ الغائب عن امتحان نهاية الفصل نتيجته (غ) ويحق له الدور الثاني، والغائب في الدور الثاني راسب (للغياب) ويعيد في مسار التعليم العام.'])],
+['sys','d',[11,12],58,'الرسوب المتكرر لعامين – المهني والتقني','انضباط عمر تعليم الكبار',`<p><b>الصف 11:</b> يُنقل إلى الصف الأعلى (التعليم العام) مع خطة علاجية بشرط الانضباط، وعدم الغياب عن امتحانات الدورين، ومناسبة العمر. فإن لم يحقق أحدها يُرفع على أن يسجل بنظام تعليم الكبار أو ينقل إلى المدارس الخاصة (التعليم العام).</p><p><b>الصف 12:</b> يسمح له بالتسجيل في تعليم الكبار أو إعادة قيده في المدارس الخاصة.</p>`],
+['sys','d',[11,12],59,'التحويل بين المسارات والتخصصات','شاغر تغيير التخصص مركز التوجيه المهني',`<p><b>الصف 11:</b></p>${O(['يسمح بالتحويل إلى مدرسة أخرى مطبقة للتخصصات حسب وجود الشاغر دون تغيير التخصص.','يسمح بالتحويل من تخصص لآخر خلال الفترة المسموح بها لتغيير الخيارات من مركز التوجيه المهني والإرشاد الطلابي، عند استيفاء متطلبات القبول ووجود شاغر.','إذا انتقل في الفصل الثاني إلى مدرسة لا تطبق المسار يكمل في التعليم العام ويختار ثلاث مواد مع خطط علاجية.'])}<p><b>الصف 12:</b></p>${O(['يسمح بالانتقال إلى مدرسة أخرى مطبقة للتخصصات دون تغيير التخصص.','يسمح بتغيير المادة الاختيارية التي اختارها في الصف 11 وفق الضوابط.','تدرس حالات ذوي الأعذار الراغبين في الانتقال إلى مدارس لا تطبق المسار وفق الضوابط.'])}`],
+['sys','d',[11,12],60,'التقارير والمؤهلات – المهني والتقني','دبلوم التعليم العام المهني والتقني شهادات معتمدة',T(['التقارير الوصفية وتقارير الأداء','المؤهلات'],[['تقرير وصفي أول منتصف الفصل الأول لجميع المواد؛ وتقرير مستوى نهاية الفصل الأول (عدا مواد المهارات الفردية وتقنية المعلومات)؛ وتقرير وصفي ثانٍ منتصف الفصل الثاني (بالاستثناء نفسه)؛ وتقرير ختامي نهاية العام لجميع المواد.','يُمنح الناجح في الصف 12 دبلوم التعليم العام المهني والتقني بمسمى التخصص، وشهادات معتمدة لمواد البرنامج من المؤسسات المشرفة عليه.']],'stack')],
+/* هـ محو الأمية */
+['sys','e',[1,12],62,'ضوابط تقويم محو الأمية وتعليم الكبار','100% التعليم المستمر نظام الفصلين',`<p><b>محو الأمية:</b> نظام العام الدراسي؛ التقويم المستمر بنسبة (100%) من القائم بالتدريس، ولا يخضع لامتحانات نهاية الفصل.</p><p><b>تعليم الكبار (7–12):</b> نظام الفصلين؛ يمتحن الدارسون في جميع المواد مع طلبة التعليم النظامي نهاية كل فصل، والدرجة من (100).</p>${L(['النهاية الكبرى (100) والصغرى (50).','تحدد النتيجة بمتوسط الفصلين مع المستوى بالدرجة والرمز.','الحضور إلزامي؛ ومن غاب عن مادة في الدور الثاني يُعد غائبًا ولا يمنح كشفًا بنتيجته.','تطبق على دارسي التربية الخاصة المواءمات الواردة في النشرة التوجيهية.'])}`],
+['sys','e',[1,12],63,'مستويات أداء الدارسين','محو الأمية تعليم الكبار',`<p><b>محو الأمية:</b></p>${LV_E}<p><b>تعليم الكبار:</b></p>${LV_F}`],
+['sys','e',[1,12],64,'الانتقال والإعادة للدارسين','شهادة التحرر من الأمية السنة الثالثة الصف السابع',`<p><b>محو الأمية:</b></p>${L(['يُمنح شهادة التحرر من الأمية بنهاية السنة الثالثة، أو بعد اجتياز اختبار تحديد المستوى المؤهل للالتحاق بالصف السابع (تعليم الكبار).','الحاصل على الشهادة يلتحق بالصف السابع نظاميًا أو في تعليم الكبار حسب شرط السن.','ينقل إلى الصف الأعلى مع خطة علاجية للمواد التي لم يحقق فيها المستوى.'])}<p><b>تعليم الكبار (7–12):</b></p>${L(['يؤدي الدور الثاني إذا حصل على (هـ) في ثلاث مواد وأقل.','يبقى للإعادة إذا حصل على (هـ) في أكثر من ثلاث مواد أساسية.','يبقى للإعادة إذا حصل على (هـ) في إحدى مواد الدور الثاني.'])}`],
+['sys','e',[7,12],65,'مؤهلات دارسي تعليم الكبار','دبلوم التعليم العام تعليم كبار دبلوم تربية خاصة التعلم المستمر',L(['كشف بالدرجات والرمز نهاية كل فصل.','يُمنح الناجح في الصف 12 دبلوم التعليم العام (تعليم كبار).','يُمنح من لم يحقق النجاح كشفًا بدرجاته والمستوى بالرمز.','يُمنح الدارس من ذوي الإعاقة السمعية (مدرسة الأمل للصم والدمج السمعي) الناجح في الصف 12 دبلوم تربية خاصة (التعلم المستمر).','يُمنح الدارس من ذوي طيف التوحد وضعاف السمع وزارعي القوقعة (غير المستفيد من الخدمة) الناجح في الصف 12 دبلوم تربية خاصة (التعلم المستمر).'])],
+/* الدرجة الحرجة */
+['crit','',[5,11],66,'الدرجة الحرجة: متى تُعالج؟','فترات المعالجة النظام الإلكتروني',`<p>آلية التعامل مع الدرجة الحرجة في نتيجة نهاية الفصل والنتيجة النهائية (الدورين) للصفوف (5–11)، وتطبق <b>قبل اعتماد النتائج في النظام الإلكتروني</b> في الفترات:</p>${O(['نهاية الفصل الدراسي الأول.','بعد ظهور نتيجة الدور الأول (متوسط الفصلين).','بعد ظهور نتيجة الدور الثاني.'])}`],
+['crit','',[5,11],67,'إجراءات معالجة الدرجة الحرجة','لجنة إدارة الامتحانات المعلم الأول إعادة تصحيح توقيع',O(['تُحصر الحالات المستحقة في جميع المواد قبل اعتماد النتائج وفق جدول الملحق (1).','يراجع معلم المادة أعمال الطالب تحت إشراف المعلم الأول بإعادة تصحيح الورقة الامتحانية أولًا، ثم مراجعة أدوات التقويم التحريرية الأخرى إذا تطلب الأمر.','عند الاستحقاق تُعدّل الدرجة في أداة التقويم المناسبة وتُشطب الدرجة السابقة.','يوقع المعلم الأول ومعلم المادة على التعديل في سجل الدرجات أو دفتر الإجابة.','يعتمد رئيس لجنة إدارة الامتحانات بالمدرسة التعديلات على الكشف وفق الملحق (1).'])],
+['crit','',[5,11],68,'معالجة الدرجة الحرجة نهاية الفصل الأول','ثلاث درجات درجتان درجة واحدة',`<p>للحالات التي تقل عن النهاية الصغرى بدرجة أو درجتين أو ثلاث:</p>${T(['مقدار النقص','الدرجات اللازم منحها','آلية المعالجة'],[['درجة واحدة','درجة واحدة','تضاف إلى دفتر إجابة الامتحان النهائي أو إلى مجموع أدوات التقويم الأخرى'],['درجتان','درجتان','كذلك'],['ثلاث درجات','ثلاث درجات','كذلك']])}`],
+['crit','',[5,11],68,'معالجة الدرجة الحرجة بعد الدور الأول','متوسط الفصلين درجتان أربع درجات الفصل الثاني',`<p>للحالات التي يقل متوسطها للفصلين عن النهاية الصغرى بدرجة أو درجتين فقط:</p>${T(['مقدار النقص في المتوسط','الدرجات اللازم منحها','آلية المعالجة'],[['درجة واحدة','درجتان','تضاف إلى دفتر إجابة الامتحان النهائي أو مجموع أدوات التقويم في أعمال الفصل الثاني'],['درجتان','أربع درجات','كذلك']])}`],
+['crit','',[5,11],69,'معالجة الدرجة الحرجة بعد الدور الثاني','دور ثان فصل واحد الفصلين',T(['مقدار النقص','الدرجات اللازمة','دور ثانٍ في فصل واحد','دور ثانٍ في الفصلين'],[['درجة واحدة','درجتان','تضاف إلى دفتر إجابة امتحان الفصل الذي تقدم فيه','تضاف إلى دفتر إجابة امتحان الدور الثاني (للفصلين/ الفصل الذي توجد به المعالجة)'],['درجتان','أربع درجات','كذلك','كذلك']],'stack')],
+/* الملاحق */
+['app','',[5,11],70,'ملحق (1): كشف حصر الحالات المستحقة','نموذج المعلم الأول رئيس لجنة',`<p>كشف بالأعمدة: اسم الطالب، درجته قبل المعالجة، مقدار النقص، عدد الدرجات اللازم منحها، درجته بعد المعالجة، آلية المعالجة، توقيع المعلم. ويعتمده المعلم الأول ورئيس لجنة إدارة الامتحانات بالمدرسة.</p><p>* آلية المعالجة: إضافة الدرجة إلى دفتر إجابة الامتحان، أو إلى أدوات التقويم الأخرى.</p>`],
+['app','',[5,11],71,'ملحق (2): أمثلة على الدرجة الحرجة','47 48 49 أمثلة',`<p><b>نهاية الفصل الأول:</b></p>${T(['الدرجة','الحالة','المعالجة','بعد'],[['47','يستحق درجتين في الامتحان ودرجة في الأدوات الأخرى','إضافة 2 للامتحان و1 للأدوات','50'],['47','يستحق 3 درجات في الامتحان','إضافة 3 للامتحان','50'],['47','يستحق درجة في الامتحان ودرجة في الأدوات','إضافة 1+1','49'],['49','يستحق درجة في الامتحان','إضافة درجة','50']],'stack')}<p><b>بعد الدور الأول:</b></p>${T(['المتوسط','المعالجة','بعد'],[['47','لا تعالج؛ يحتاج 6 درجات في أعمال الفصل الثاني','—'],['48','إضافة 4 درجات إلى أعمال الفصل الثاني','50'],['49','إضافة درجتين إلى أعمال الفصل الثاني','50']],'stack')}<p><b>بعد الدور الثاني:</b></p>${T(['المتوسط','المعالجة','بعد'],[['47','لا تعالج؛ يحتاج 6 درجات','—'],['48','الفصل الأول 28 والثاني 68: يؤدي الدور الثاني للفصل الأول فقط، وتضاف 4 درجات لدفتر الدور الثاني','50'],['49','إضافة درجتين في الفصل الذي تقدم لامتحانه','50']],'stack')}`]
+].map((r,i)=>({i,ch:r[0],s:r[1],g:r[2],p:r[3],t:r[4],k:r[5],b:r[6]}));
+
+/* ===== أدوات النص ===== */
+const nz=s=>s.replace(/[ً-ْٰـ]/g,'').replace(/[أإآٱ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه').replace(/ؤ/g,'و').replace(/ئ/g,'ي').replace(/[٠-٩]/g,d=>'٠١٢٣٤٥٦٧٨٩'.indexOf(d)).toLowerCase();
+const strip=h=>{const d=document.createElement('div');d.innerHTML=h;return d.textContent};
+E.forEach(e=>{e.txt=strip(e.b);e.nt=nz(e.t);e.nk=nz(e.k+' '+CH[e.ch].n+' '+(e.s?SYS[e.s]:''));e.nb=nz(e.txt)});
+const $=id=>document.getElementById(id);
+const st={q:'',sys:'',g:0,ch:''};
+const sysName=e=>e.s?SYS[e.s]:'';
+const gTxt=g=>g[0]===1&&g[1]===12?'1–12':g[0]===g[1]?'الصف '+g[0]:g[0]+'–'+g[1];
+
+/* تمييز النتائج داخل DOM */
+function hl(root,terms){if(!terms.length)return;const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);const nodes=[];while(w.nextNode())nodes.push(w.currentNode);
+ for(const n of nodes){const s=n.nodeValue;let ns='',map=[];for(let i=0;i<s.length;i++){const c=nz(s[i]);for(const ch of c){ns+=ch;map.push(i)}}
+  const rg=[];for(const t of terms){let k=0;while((k=ns.indexOf(t,k))>-1){rg.push([map[k],map[k+t.length-1]+1]);k+=t.length}}
+  if(!rg.length)continue;rg.sort((a,b)=>a[0]-b[0]);const f=document.createDocumentFragment();let last=0;
+  for(const [a,b] of rg){if(a<last)continue;f.append(s.slice(last,a));const m=document.createElement('mark');m.textContent=s.slice(a,b);f.append(m);last=b}
+  f.append(s.slice(last));n.replaceWith(f)}}
+
+/* ===== البحث والتصفية ===== */
+function filtered(){const terms=nz(st.q).split(/\s+/).filter(x=>x.length>1);
+ let r=E.filter(e=>(!st.sys||e.s===st.sys||(!e.s&&st.sys==='gen'))&&(!st.g||(st.g>=e.g[0]&&st.g<=e.g[1]))&&(!st.ch||e.ch===st.ch));
+ if(st.sys==='gen')r=r.filter(e=>!e.s||e.s==='a');
+ if(terms.length){r=r.map(e=>{let sc=0;for(const t of terms){const a=e.nt.includes(t),b=e.nk.includes(t),c=e.nb.includes(t);if(!a&&!b&&!c)return null;sc+=(a?10:0)+(b?4:0)+(c?1+e.nb.split(t).length:0)}return{e,sc}}).filter(Boolean).sort((x,y)=>y.sc-x.sc).map(x=>x.e)}
+ return{r,terms}}
+function card(e,i,terms){const c=CH[e.ch].c;return `<article class="card tilt" style="animation-delay:${Math.min(i,10)*40}ms;border-inline-start:5px solid ${c}" data-i="${e.i}"><span class="wm" aria-hidden="true">${e.p}</span>
+ <div class="meta"><span class="tag p">ص ${e.p}</span><span class="tag">${CH[e.ch].n}</span>${e.s?`<span class="tag">${sysName(e)}</span>`:''}<span class="tag">الصفوف ${gTxt(e.g)}</span></div>
+ <h3>${e.t}</h3><div class="body clip">${e.b}</div><button class="more" data-open="${e.i}">اقرأ البند كاملًا ←</button></article>`}
+let shown=[];
+function render(){const{r,terms}=filtered();shown=r;
+ const t=st.q?`نتائج البحث عن «${st.q.replace(/[<>&"]/g,'')}»`:st.ch?CH[st.ch].n:'كل محتوى الوثيقة';$('rtitle').textContent=t;
+ $('rcount').textContent=r.length?`${r.length} بندًا${st.g?' · الصف '+st.g:''}${st.sys&&st.sys!=='gen'?' · '+SYS[st.sys]:''}`:'';
+ $('res').innerHTML=r.length?r.map((e,i)=>card(e,i,terms)).join(''):`<div class="empty"><h3>لا توجد نتائج مطابقة</h3><p>جرّب كلمة أخرى، أو اختر «جميع الصفوف» و«الكل».</p></div>`;
+ hl($('res'),terms);tilts();
+ document.querySelectorAll('#toc button').forEach(b=>b.setAttribute('aria-current',b.dataset.ch===st.ch))}
+
+/* الفهرس */
+$('toc').innerHTML='<h2>فهرس الوثيقة</h2>'+`<button data-ch="">كل البنود<i>${E.length}</i></button>`+Object.entries(CH).map(([k,v])=>`<button data-ch="${k}"><span>${v.n}</span><i>ص ${v.p}</i></button>`).join('');
+$('toc').onclick=ev=>{const b=ev.target.closest('button');if(!b)return;st.ch=b.dataset.ch;render();$('browse').scrollIntoView({behavior:'smooth'})};
+/* شرائح الأنظمة */
+const SC=[['','الكل'],['a','التعليم العام'],['b','البرامج الدولية'],['c','التربية الخاصة'],['d','المهني والتقني'],['e','محو الأمية وتعليم الكبار']];
+$('sysChips').innerHTML=SC.map(([k,n])=>`<button class="chip" data-s="${k}" aria-pressed="${k===''}">${n}</button>`).join('');
+$('sysChips').onclick=ev=>{const b=ev.target.closest('.chip');if(!b)return;st.sys=b.dataset.s;document.querySelectorAll('.chip').forEach(x=>x.setAttribute('aria-pressed',x===b));render()};
+$('steps').innerHTML='<span class="sl">الصف</span>'+[0,1,2,3,4,5,6,7,8,9,10,11,12].map(g=>`<button class="step" data-g="${g}" aria-pressed="${g===0}" style="--h:${g?8+g*2.6:30}px">${g||'الكل'}</button>`).join('');
+$('steps').onclick=e=>{const b=e.target.closest('.step');if(!b)return;st.g=+b.dataset.g;document.querySelectorAll('.step').forEach(x=>x.setAttribute('aria-pressed',x===b));render()};
+/* البحث */
+let tm;$('q').oninput=()=>{clearTimeout(tm);tm=setTimeout(()=>{st.q=$('q').value.trim();if(st.q)st.ch='';render()},160)};
+$('sform').onsubmit=ev=>{ev.preventDefault();st.q=$('q').value.trim();render();$('browse').scrollIntoView({behavior:'smooth'})};
+document.addEventListener('keydown',ev=>{if(ev.key==='/'&&document.activeElement.tagName!=='INPUT'){ev.preventDefault();$('q').focus()}if(ev.key==='Escape')close()});
+const SG=['الدرجة الحرجة','الدور الثاني','المشروع','الأسئلة القصيرة','دبلوم التعليم العام','التظلم','ملف أعمال الطالب','الرسوب المتكرر'];
+$('sugg').innerHTML=SG.map(s=>`<button type="button">${s}</button>`).join('');
+$('sugg').onclick=ev=>{const b=ev.target.closest('button');if(!b)return;$('q').value=b.textContent;st.q=b.textContent;st.ch='';render();$('browse').scrollIntoView({behavior:'smooth'})};
+
+/* ===== القارئ ===== */
+let cur=-1;
+function open(i){const k=shown.findIndex(e=>e.i===i);const e=k>-1?shown[k]:E[i];cur=k>-1?k:-1;
+ $('dM').innerHTML=`<span class="tag p">ص ${e.p}</span><span class="tag">${CH[e.ch].n}</span>${e.s?`<span class="tag">${sysName(e)}</span>`:''}<span class="tag">الصفوف ${gTxt(e.g)}</span>`;
+ $('dT').textContent=e.t;$('dB').innerHTML=e.b;hl($('dB'),nz(st.q).split(/\s+/).filter(x=>x.length>1));
+ const list=cur>-1?shown:E,pos=cur>-1?cur:i,pv=list[pos-1],nx=list[pos+1];
+ $('dPrev').textContent=pv?'→ '+pv.t:'';$('dPrev').style.visibility=pv?'visible':'hidden';$('dPrev').onclick=()=>pv&&open(pv.i);
+ $('dNext').textContent=nx?nx.t+' ←':'';$('dNext').style.visibility=nx?'visible':'hidden';$('dNext').onclick=()=>nx&&open(nx.i);
+ $('dCopy').onclick=async()=>{try{await navigator.clipboard.writeText(e.t+'\n'+e.txt+'\n(الوثيقة العامة لتقويم تعلم الطلبة 2026، ص '+e.p+')');$('dCopy').textContent='تم النسخ ✓'}catch(x){$('dCopy').textContent='تعذّر النسخ'}setTimeout(()=>$('dCopy').textContent='نسخ النص',1600)};
+ const s=$('sheet');s.style.animation='none';void s.offsetWidth;s.style.animation='';$('dlg').classList.add('on');$('dX').focus()}
+function close(){$('dlg').classList.remove('on')}
+$('dX').onclick=close;$('dlg').onclick=ev=>{if(ev.target.id==='dlg')close()};
+$('res').onclick=ev=>{const b=ev.target.closest('[data-open]');if(b)open(+b.dataset.open)};
+
+/* ===== المشهد ثلاثي الأبعاد ===== */
+const ks=Object.keys(CH),N=ks.length;
+const desc={intro:'أهمية التقويم ونطاق الوثيقة',terms:'12 مصطلحًا معرّفًا',guide:'11 موجهًا عامًا',cont:'التكويني والختامي',tools:'11 أداة تقويم',mod:'المتابعة والتدقيق',sys:'5 أنظمة تعليمية',crit:'المعالجة والضوابط',app:'النماذج والأمثلة'};
+const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function goCh(k){st.ch=k;st.q='';$('q').value='';render();setTimeout(()=>$('browse').scrollIntoView({behavior:'smooth'}),rm?0:650)}
+function wrapTxt(ctx,t,max){const w=t.split(' ');const lines=[];let l='';for(const x of w){const s=l?l+' '+x:x;if(ctx.measureText(s).width>max&&l){lines.push(l);l=x}else l=s}lines.push(l);return lines}
+function rr(ctx,x,y,w,h,r){ctx.beginPath();ctx.moveTo(x+r,y);ctx.arcTo(x+w,y,x+w,y+h,r);ctx.arcTo(x+w,y+h,x,y+h,r);ctx.arcTo(x,y+h,x,y,r);ctx.arcTo(x,y,x+w,y,r);ctx.closePath()}
+function drawCard(cv,k,i){const W=cv.width,H=cv.height,c=cv.getContext('2d');c.clearRect(0,0,W,H);
+ const g=c.createLinearGradient(0,0,0,H);g.addColorStop(0,'#ffffff');g.addColorStop(1,'#e9ecfb');rr(c,6,6,W-12,H-12,40);c.fillStyle=g;c.fill();
+ c.save();rr(c,6,6,W-12,H-12,40);c.clip();c.fillStyle=CH[k].c;c.fillRect(0,0,W,150);c.globalAlpha=.15;c.beginPath();c.arc(70,120,150,0,7);c.fillStyle='#fff';c.fill();c.restore();
+ c.direction='rtl';c.textAlign='right';c.fillStyle='#fff';c.font='700 64px "Reem Kufi",Tajawal,sans-serif';c.fillText(String(i+1).padStart(2,'0'),W-44,104);
+ c.fillStyle='#22306b';c.font='700 58px "Reem Kufi",Tajawal,sans-serif';const ls=wrapTxt(c,CH[k].n,W-90);ls.forEach((l,j)=>c.fillText(l,W-44,250+j*74));
+ c.fillStyle='#5b6180';c.font='500 36px Tajawal,sans-serif';wrapTxt(c,desc[k],W-90).forEach((l,j)=>c.fillText(l,W-44,250+ls.length*74+30+j*48));
+ c.textAlign='left';c.direction='ltr';rr(c,40,H-110,170,64,32);c.fillStyle='#22306b';c.fill();c.fillStyle='#fff';c.font='700 34px Tajawal';c.direction='rtl';c.textAlign='center';c.fillText('ص '+CH[k].p,125,H-66);
+ c.textAlign='right';c.fillStyle=CH[k].c;c.font='700 32px Tajawal';c.fillText('افتح الفصل ←',W-44,H-66)}
+function drawCover(cv){const W=cv.width,H=cv.height,c=cv.getContext('2d');const g=c.createLinearGradient(0,0,W,H);g.addColorStop(0,'#2a3a86');g.addColorStop(1,'#141c4d');c.fillStyle=g;c.fillRect(0,0,W,H);
+ c.fillStyle='#e8875a';c.fillRect(0,H*.62,W,16);c.globalAlpha=.12;c.strokeStyle='#fff';c.lineWidth=40;c.beginPath();c.arc(W*.2,H*.18,190,0,7);c.stroke();c.globalAlpha=1;
+ c.direction='rtl';c.textAlign='right';c.fillStyle='#fff';c.font='700 64px "Reem Kufi",Tajawal';['الوثيقة العامة','لتقويم تعلم الطلبة'].forEach((l,j)=>c.fillText(l,W-50,H*.32+j*84));
+ c.fillStyle='#ffb48d';c.font='700 58px "Reem Kufi",Tajawal';c.fillText('للصفوف (1–12)',W-50,H*.32+180);
+ c.fillStyle='#c9cff0';c.font='500 34px Tajawal';c.fillText('المديرية العامة للتقويم التربوي',W-50,H*.78);c.fillText('وزارة التعليم · 2026م',W-50,H*.78+50)}
+function cssRing(){const s=$('stage'),ring=$('ring');s.classList.add('on');
+ ring.innerHTML=ks.map((k,i)=>`<div class="leaf" data-ch="${k}" style="--c:${CH[k].c}" role="button" tabindex="0"><b>${String(i+1).padStart(2,'0')}</b><div><h3>${CH[k].n}</h3><small>${desc[k]}</small></div><span class="pg">ص ${CH[k].p}</span></div>`).join('');
+ const L=[...ring.children];let a=0;const R=()=>Math.round((ring.offsetWidth+26)/2/Math.tan(Math.PI/N));
+ (function lp(){a+=rm?0:.15;const r=R();L.forEach((l,i)=>l.style.transform=`rotateY(${i*360/N}deg) translateZ(${r}px)`);ring.style.transform=`translateZ(-${r}px) rotateX(-8deg) rotateY(${a}deg)`;requestAnimationFrame(lp)})();
+ ring.onclick=e=>{const l=e.target.closest('.leaf');if(l)goCh(l.dataset.ch)}}
+function initGL(){const cv=$('gl');let R;try{R=new THREE.WebGLRenderer({canvas:cv,antialias:true,alpha:true})}catch(e){return false}
+ R.setPixelRatio(Math.min(devicePixelRatio,2));const S=new THREE.Scene();S.fog=new THREE.Fog(0x141c4d,10,26);
+ const cam=new THREE.PerspectiveCamera(42,1,.1,100);cam.position.set(0,.6,12.5);
+ S.add(new THREE.AmbientLight(0xffffff,.65));const dl=new THREE.DirectionalLight(0xffffff,.9);dl.position.set(4,6,8);S.add(dl);const pl=new THREE.PointLight(0xe8875a,2.2,14);pl.position.set(-2,1,3);S.add(pl);
+ const root=new THREE.Group(),orbit=new THREE.Group();S.add(root);root.add(orbit);
+ /* الوثيقة في المركز */
+ const ccv=document.createElement('canvas');ccv.width=720;ccv.height=980;drawCover(ccv);const ctex=new THREE.CanvasTexture(ccv);
+ const edge=new THREE.MeshStandardMaterial({color:0xe8875a,roughness:.4,metalness:.3}),pageM=new THREE.MeshStandardMaterial({color:0xf3f1ec,roughness:.9});
+ const book=new THREE.Mesh(new THREE.BoxGeometry(2.1,2.86,.34),[pageM,edge,pageM,pageM,new THREE.MeshStandardMaterial({map:ctex,roughness:.55}),new THREE.MeshStandardMaterial({color:0x1b2662,roughness:.6})]);root.add(book);
+ const halo=new THREE.Mesh(new THREE.RingGeometry(1.9,1.96,96),new THREE.MeshBasicMaterial({color:0xffb48d,transparent:true,opacity:.5,side:THREE.DoubleSide}));halo.position.z=-.4;root.add(halo);
+ /* المدارات */
+ [3.7,4.3].forEach((r,j)=>{const t=new THREE.Mesh(new THREE.TorusGeometry(r,.01,8,160),new THREE.MeshBasicMaterial({color:j?0x8fa2f0:0xe8875a,transparent:true,opacity:.45}));t.rotation.x=Math.PI/2+(j?.25:-.12);root.add(t)});
+ /* بطاقات الفصول */
+ const cards=[],texs=[];const back=new THREE.MeshBasicMaterial({color:0x2a3a86});
+ ks.forEach((k,i)=>{const c2=document.createElement('canvas');c2.width=512;c2.height=700;drawCard(c2,k,i);const tx=new THREE.CanvasTexture(c2);tx.anisotropy=4;texs.push([c2,tx,k,i]);
+  const g=new THREE.Group();const geo=new THREE.PlaneGeometry(1.55,2.12);const f=new THREE.Mesh(geo,new THREE.MeshBasicMaterial({map:tx,transparent:true}));const b=new THREE.Mesh(geo,back);b.rotation.y=Math.PI;b.scale.set(.97,.97,1);g.add(f,b);
+  const a=i/N*Math.PI*2;g.position.set(Math.sin(a)*3.9,Math.sin(i*1.3)*.55,Math.cos(a)*3.9);g.rotation.y=a;g.userData={k,a,s:1};f.userData.g=g;orbit.add(g);cards.push(f)});
+ document.fonts&&document.fonts.ready.then(()=>{drawCover(ccv);ctex.needsUpdate=true;texs.forEach(([c2,tx,k,i])=>{drawCard(c2,k,i);tx.needsUpdate=true})});
+ /* الجسيمات */
+ const P=900,pos=new Float32Array(P*3);for(let i=0;i<P;i++){const r=5+Math.random()*12,t=Math.random()*6.28,p=Math.acos(2*Math.random()-1);pos.set([r*Math.sin(p)*Math.cos(t),r*Math.cos(p)*.6,r*Math.sin(p)*Math.sin(t)],i*3)}
+ const pg=new THREE.BufferGeometry();pg.setAttribute('position',new THREE.BufferAttribute(pos,3));const pts=new THREE.Points(pg,new THREE.PointsMaterial({color:0xffd9c3,size:.05,transparent:true,opacity:.75}));S.add(pts);
+ /* التفاعل */
+ const ray=new THREE.Raycaster(),m=new THREE.Vector2(9,9);let rot=0,tgt=null,vel=.0025,drag=false,lx=0,mv=0,hov=null,mx=0,my=0;const tip=$('tip');
+ const sz=()=>{const w=cv.clientWidth,h=cv.clientHeight;R.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix();const mob=w<860;cam.position.z=mob?13.5:12.5;const vh=2*(cam.position.z-.6)*Math.tan(Math.PI*21/180),py=h-(mob?200:290);root.position.set(0,(.5-py/h)*vh+.6,0);root.scale.setScalar(mob?Math.min(.56,w/700):.76)};
+ new ResizeObserver(sz).observe(cv);sz();
+ const xy=e=>{const r=cv.getBoundingClientRect();m.x=(e.clientX-r.left)/r.width*2-1;m.y=-(e.clientY-r.top)/r.height*2+1;mx=m.x;my=m.y;return r};
+ cv.addEventListener('pointerdown',e=>{drag=true;lx=e.clientX;mv=0;tgt=null});
+ addEventListener('pointermove',e=>{if(e.target!==cv&&!drag){m.set(9,9);return}const r=xy(e);if(drag){const dx=e.clientX-lx;lx=e.clientX;mv+=Math.abs(dx);rot+=dx*.008;vel=dx*.0008}tip.style.left=(e.clientX-r.left+16)+'px';tip.style.top=(e.clientY-r.top+16)+'px'});
+ addEventListener('pointerup',()=>{drag=false});
+ cv.addEventListener('pointerleave',()=>{m.set(9,9)});
+ cv.addEventListener('click',e=>{if(mv>6)return;xy(e);ray.setFromCamera(m,cam);const h=ray.intersectObjects(cards)[0];if(h){const g=h.object.userData.g;let t=-g.userData.a;t+=Math.round((rot-t)/(Math.PI*2))*Math.PI*2;tgt=t;goCh(g.userData.k)}});
+ const clk=new THREE.Clock();
+ (function loop(){const t=clk.getElapsedTime();
+  if(tgt!==null){rot+=(tgt-rot)*.08;if(Math.abs(tgt-rot)<.002)tgt=null}else if(!drag){rot+=rm?0:vel;vel+=(.0025-vel)*.02}
+  orbit.rotation.y=rot;root.rotation.x+=((-my*.12+.08)-root.rotation.x)*.05;root.rotation.z+=((mx*.05)-root.rotation.z)*.05;
+  book.rotation.y=Math.sin(t*.5)*.35;book.position.y=Math.sin(t*1.1)*.12;halo.rotation.z=t*.2;halo.position.y=book.position.y;pts.rotation.y=t*.02;pl.position.x=Math.sin(t*.7)*3;
+  ray.setFromCamera(m,cam);const h=ray.intersectObjects(cards)[0];const ng=h?h.object.userData.g:null;
+  if(ng!==hov){hov=ng;cv.style.cursor=hov?'pointer':'';tip.style.opacity=hov?1:0;if(hov)tip.textContent=CH[hov.userData.k].n+' · ص '+CH[hov.userData.k].p}
+  cards.forEach(f=>{const g=f.userData.g,s=g===hov?1.16:1;g.userData.s+=(s-g.userData.s)*.15;g.scale.setScalar(g.userData.s);g.position.y+=Math.sin(t*1.4+g.userData.a*3)*.0015});
+  R.render(S,cam);requestAnimationFrame(loop)})();
+ return true}
+if(!(window.THREE&&initGL()))cssRing();
+
+/* كلمات طافية */
+const DW=['التقويم التكويني','الدرجة الحرجة','ملف أعمال الطالب','المشروع','الدور الثاني','التظلم','الفحص والتدقيق','الامتحان النهائي','الأسئلة القصيرة','دبلوم التعليم العام','التقرير','الملاحظة','الرسوب المتكرر','الاختبار القصير'];
+$('drift').innerHTML=DW.map((w,i)=>`<button type="button" style="left:${i%2?2+(i*7)%13:83+(i*5)%12}%;top:${10+(i*17)%60}%;animation-delay:-${i*1.7}s;font-size:${13+(i%4)*3}px">${w}</button>`).join('');
+$('drift').onclick=e=>{const b=e.target.closest('button');if(!b)return;$('q').value=b.textContent;st.q=b.textContent;st.ch='';render();$('browse').scrollIntoView({behavior:'smooth'})};
+
+/* عدادات */
+const io=new IntersectionObserver(es=>es.forEach(en=>{if(!en.isIntersecting)return;io.unobserve(en.target);const el=en.target,n=+el.dataset.n,t0=performance.now();(function f(t){const p=Math.min(1,(t-t0)/1100);el.textContent=Math.round(n*(1-(1-p)**3));if(p<1)requestAnimationFrame(f)})(t0)}));
+document.querySelectorAll('[data-n]').forEach(e=>io.observe(e));
+
+/* بطاقات الأنظمة المقلوبة */
+const FL=[['a','أ','التعليم العام','المدارس الحكومية والخاصة أحادية وثنائية اللغة · 1–12','#22306b',['1–4: نظام عام دراسي بلا امتحان نهائي','5–9: أدوات 60% وامتحان 40%','10: أدوات 40% وامتحان 60%','12: أدوات 30% وامتحان 70%']],
+['b','ب','البرامج الدولية','المدارس الخاصة · 1–12','#3c7fc4',['تقويم وفق المؤسسة المانحة للمؤهل','التربية الإسلامية والدراسات الاجتماعية إلزاميتان','لا يُعتد بالاختبارات التجريبية','معادلة المؤهل بشهادات الوزارة']],
+['c','ج','التربية الخاصة','الدمج الكلي والجزئي ومدارس التربية الخاصة','#8a5cc9',['مواءمات أدوات التقويم','5–10: الامتحان على مستوى المدرسة','الإعاقة الذهنية: تقرير وصفي','دبلوم التعليم العام (التربية الخاصة)']],
+['d','د','المهني والتقني','الصفان 11–12','#d4566a',['التخصص مادة واحدة في الكشف','اختيارية واحدة وتخصص واحد','نظام BTEC والتخصصات الهندسية','دبلوم التعليم العام المهني والتقني']],
+['e','هـ','محو الأمية وتعليم الكبار','الدارسون بنظام التعليم المستمر','#c9772f',['محو الأمية: تقويم مستمر 100%','شهادة التحرر من الأمية بعد 3 سنوات','تعليم الكبار 7–12 بنظام الفصلين','دبلوم التعليم العام (تعليم كبار)']]];
+$('flips').innerHTML=FL.map(([k,l,n,s,c,f])=>`<button class="flip" style="--c:${c}" data-s="${k}" aria-label="${n}"><div class="face front"><div class="L">${l}</div><div><h3>${n}</h3><small>${s}</small></div></div><div class="face back"><h3 style="color:${c}">${n}</h3><ul>${f.map(x=>`<li>${x}</li>`).join('')}</ul><span>اعرض البنود ←</span></div></button>`).join('');
+$('flips').onclick=e=>{const b=e.target.closest('.flip');if(!b)return;if(matchMedia('(hover:none)').matches&&!b.classList.contains('on')){document.querySelectorAll('.flip.on').forEach(x=>x.classList.remove('on'));b.classList.add('on');return}
+ st.sys=b.dataset.s;st.ch='';document.querySelectorAll('.chip').forEach(x=>x.setAttribute('aria-pressed',x.dataset.s===st.sys));render();$('browse').scrollIntoView({behavior:'smooth'})};
+
+/* إمالة البطاقات ثلاثية الأبعاد */
+function tilts(){if(rm||matchMedia('(hover:none)').matches)return;document.querySelectorAll('.tilt:not([data-t])').forEach(c=>{c.dataset.t=1;
+ c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform=`rotateY(${x*5}deg) rotateX(${-y*5}deg) translateZ(4px)`});
+ c.addEventListener('pointerleave',()=>c.style.transform='')})}
+
+/* ===== الأدوات ===== */
+for(let g=1;g<=12;g++){$('lvG').insertAdjacentHTML('beforeend',`<option value="${g}"${g===9?' selected':''}>الصف ${g}</option>`);$('trG').insertAdjacentHTML('beforeend',`<option value="${g}"${g===9?' selected':''}>الصف ${g}</option>`)}
+function lv(){const g=+$('lvG').value,m=Math.max(0,Math.min(100,+$('lvM').value||0));
+ const L=m>=90?['أ','ممتاز','A']:m>=80?['ب','جيد جدًا','B']:m>=65?['ج','جيد','C']:m>=50?['د','مقبول','D']:g<=4?['هـ','يحتاج إلى مساعدة','E']:['هـ','راسب','F'];
+ const crit=g>=5&&g<=11&&m<50&&m>=47;
+ $('lvO').innerHTML=`<div class="big">${L[0]} · ${L[1]}</div><small>الرمز الإنجليزي: ${L[2]} · المرجع: مستويات الأداء ص 28${crit?' · <b style="color:#ffd0b8">قد تكون درجة حرجة، انظر الأداة المجاورة</b>':''}</small>`}
+function cr(){const p=+$('crP').value,m=+$('crM').value||0,d=50-m;let h,s;
+ if(d<=0){h='لا يحتاج معالجة';s='الدرجة بلغت النهاية الصغرى (50).'}
+ else if(p===1){if(d<=3){h=`يُمنح ${d} ${d===1?'درجة':d===2?'درجتان':'درجات'}`;s='بعد المراجعة وإعادة التصحيح، تضاف إلى دفتر إجابة الامتحان النهائي أو إلى مجموع أدوات التقويم الأخرى (ص 68).'}else{h='ليست درجة حرجة';s='المعالجة نهاية الفصل الأول تشمل نقص 1–3 درجات فقط.'}}
+ else{if(d<=2){h=`يُمنح ${d*2} درجات`;s=(p===2?'تضاف إلى دفتر إجابة الامتحان النهائي أو أدوات التقويم في أعمال الفصل الدراسي الثاني (ص 68).':'تضاف إلى دفتر إجابة امتحان الفصل الذي تقدم فيه، أو دفتر الدور الثاني إن كان في الفصلين (ص 69).')+' النقص في المتوسط × 2 لأن المتوسط من فصلين.'}else{h='ليست درجة حرجة';s=`المتوسط ${m} يحتاج ${d*2} درجات؛ والمعالجة بعد الدورين لنقص درجة أو درجتين فقط.`}}
+ $('crO').innerHTML=`<div class="big">${h}</div><small>${s} ويشترط استحقاق الطالب بعد مراجعة المعلم الأول، والاعتماد من رئيس لجنة إدارة الامتحانات.</small>`}
+function tr(){const g=+$('trG').value,n=Math.max(0,+$('trN').value||0),r=+$('trR').value;let h,s;
+ $('trL').textContent=g>=5&&g<=10?'عدد المواد الأساسية التي حصل فيها على (هـ)':'عدد المواد التي حصل فيها على (هـ)';
+ if(g<=4){h='يُنقل إلى الصف الأعلى';s='مع خطط علاجية للمواد التي لم يحقق فيها المستوى (ص 29).'}
+ else if(r===2){h=n?'يبقى للإعادة':(g===12?'يُمنح الدبلوم':'يُنقل إلى الصف الأعلى');s=n?'حصل على (هـ) في إحدى مواد الدور الثاني. ومن غاب عن مادة في الدور الثاني يُعد راسبًا للغياب.':'نجح في جميع مواد الدور الثاني.'}
+ else if(n===0){h=g===12?'يُمنح دبلوم التعليم العام':'يُنقل إلى الصف الأعلى';s='حقق المستوى (أ–د) في '+(g<=10?'المواد الأساسية':'جميع المواد الأساسية والاختيارية')+'.'}
+ else if(n<=3){h='يؤدي امتحان الدور الثاني';s=`في ${n} ${n===1?'مادة':'مواد'}، في محتوى الفصل الذي رسب فيه.`}
+ else{h='يبقى للإعادة';s='حصل على (هـ) في أكثر من ثلاث مواد'+(g===12?'، ويعيد لعام دراسي واحد فقط.':'.')}
+ $('trO').innerHTML=`<div class="big">${h}</div><small>${s} · نظام التعليم العام، ص ${g<=10?29:30}. قبل اعتماد النتيجة راجع معالجة الدرجة الحرجة.</small>`}
+['lvG','lvM'].forEach(x=>$(x).oninput=lv);['crP','crM'].forEach(x=>$(x).oninput=cr);['trG','trN','trR'].forEach(x=>$(x).oninput=tr);
+lv();cr();tr();render();
+}
+</script>
+</body>
+</html>
